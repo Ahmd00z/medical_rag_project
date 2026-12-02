@@ -1,9 +1,3 @@
-<p align="center">
-  <img width="900" alt="StatPearls Medical RAG — Bilingual Refusal Gate" src="https://github.com/user-attachments/assets/8699b1aa-cc66-494a-93a1-f74feb0e404d" />
-  <br>
-  <sub><strong>Bilingual Out-of-Scope Refusal (Arabic):</strong> Refuses non-medical queries in Arabic (<code>مين محمد صلاح</code>) with <code>Top Rerank: 0.0150</code> and <code>0 cited / 0 retrieved</code>, alongside live pipeline stack telemetry.</sub>
-</p>
-
 ## 🩺 StatPearls Medical RAG — Evidence-Grounded Clinical Decision Support
 
 > A bilingual (**Arabic / English**) medical-knowledge retrieval assistant grounded strictly in the **StatPearls** clinical corpus ([`MedRAG/statpearls`](https://huggingface.co/datasets/MedRAG/statpearls)). Every medical claim is synthesized exclusively from retrieved passages with traceable `[chunk_id]` citations, while out-of-scope, ungrounded, entity-mismatched, or unsafe personal medical advice queries are cleanly intercepted by an **Evidence Refusal Gate**.
