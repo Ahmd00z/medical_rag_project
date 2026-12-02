@@ -7,14 +7,23 @@
 
 ## 🎥 Live Demo & UI Preview
 
-* **Full Video Walkthrough (Google Drive):** [Watch the StatPearls Medical RAG Demo](https://drive.google.com/drive/folders/16aQUaEk5tle_Cdqrf0A92WdjEaRwI0sz?usp=drive_link)
+---
 
-| Grounded Clinical Synthesis (English) | Evidence Refusal Gate — Out-of-Scope (English) | Evidence Refusal Gate — Bilingual (Arabic) |
-| :---: | :---: | :---: |
-| ![DKA Clinical Synthesis](<img width="1536" height="818" alt="Screenshot 2026-12-02 061047" src="https://github.com/user-attachments/assets/e0ed8eb3-fe66-4015-b863-9e2349cf7d14" />
-) | ![Out of Scope Refusal](<img width="1522" height="717" alt="Screenshot 2026-12-02 061024" src="https://github.com/user-attachments/assets/8f2fdddb-0155-4447-be72-74d2141582fe" />
-) | ![Arabic Out of Scope Refusal](<img width="1917" height="866" alt="Screenshot 2026-12-02 055810" src="https://github.com/user-attachments/assets/1d0542ce-d133-453a-8e58-71c1dc6bf474" />
-) |
+## System Showcase (Screenshots & Demo)
+
+* 🎬 **Interactive Video Walkthrough:** [Open Demo Folder on Google Drive](https://drive.google.com/drive/folders/16aQUaEk5tle_Cdqrf0A92WdjEaRwI0sz?usp=drive_link)
+
+| Grounded Clinical Synthesis (English — DKA Criteria) | Entity / Code Verification Refusal (`NASA`) |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/e0ed8eb3-fe66-4015-b863-9e2349cf7d14" alt="DKA Clinical Synthesis" width="420"> | <img src="https://github.com/user-attachments/assets/8f2fdddb-0155-4447-be72-74d2141582fe" alt="Out of Scope Refusal" width="420"> |
+| *Synthesizes pediatric & adult DKA diagnostic thresholds strictly from retrieved StatPearls passages.* | *Detects that the entity `NASA` does not appear in any retrieved passage (`Top Rerank: 0.0008`) and triggers deterministic refusal.* |
+
+| Bilingual Out-of-Scope Refusal (Arabic) | Full Workspace & Pipeline Telemetry |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/1d0542ce-d133-453a-8e58-71c1dc6bf474" alt="Arabic Out of Scope Refusal" width="420"> | <img src="https://github.com/user-attachments/assets/1d0542ce-d133-453a-8e58-71c1dc6bf474" alt="Full UI Telemetry" width="420"> |
+| *Refuses non-medical queries in Arabic (`مين محمد صلاح`) with `Top Rerank: 0.0150` and `0 cited / 0 retrieved`.* | *Displays live retrieval diagnostics: gate status, top reranker confidence score, model routing, and latency.* |
+
+---
 | Synthesizes Pediatric vs. Adult Diabetic Ketoacidosis (DKA) criteria strictly from retrieved StatPearls chunks. | Detects non-medical query (`"who is nasa academy"`, `Top Rerank: 0.0008`) and triggers Gate Refusal. | Detects non-medical Arabic query (`"مين محمد صلاح"`, `Top Rerank: 0.0150`) and declines in Arabic cleanly. |
 
 > **Note on Screenshot Paths:** Save your UI screenshots under `assets/` (e.g., `assets/screenshot_ui_overview.png`, `assets/screenshot_dka.png`, `assets/screenshot_refusal_en.png`, `assets/screenshot_refusal_ar.png`) or update the `src` paths above to match your repository folder.
