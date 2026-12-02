@@ -1,3 +1,4 @@
+<img width="1917" height="866" alt="Screenshot 2026-12-02 055810" src="https://github.com/user-attachments/assets/8699b1aa-cc66-494a-93a1-f74feb0e404d" />
 # 🩺 StatPearls Medical RAG — Evidence-Grounded Clinical Decision Support
 
 > A bilingual (**Arabic / English**) medical-knowledge retrieval assistant grounded strictly in the **StatPearls** clinical corpus ([`MedRAG/statpearls`](https://huggingface.co/datasets/MedRAG/statpearls)). Every medical claim is synthesized exclusively from retrieved passages with traceable `[chunk_id]` citations, while out-of-scope, ungrounded, entity-mismatched, or unsafe personal medical advice queries are cleanly intercepted by an **Evidence Refusal Gate**.
@@ -10,7 +11,10 @@
 
 | Grounded Clinical Synthesis (English) | Evidence Refusal Gate — Out-of-Scope (English) | Evidence Refusal Gate — Bilingual (Arabic) |
 | :---: | :---: | :---: |
-| ![DKA Clinical Synthesis](assets/screenshot_dka.png) | ![Out of Scope Refusal](assets/screenshot_refusal_en.png) | ![Arabic Out of Scope Refusal](assets/screenshot_refusal_ar.png) |
+| ![DKA Clinical Synthesis](<img width="1536" height="818" alt="Screenshot 2026-12-02 061047" src="https://github.com/user-attachments/assets/e0ed8eb3-fe66-4015-b863-9e2349cf7d14" />
+) | ![Out of Scope Refusal](<img width="1522" height="717" alt="Screenshot 2026-12-02 061024" src="https://github.com/user-attachments/assets/8f2fdddb-0155-4447-be72-74d2141582fe" />
+) | ![Arabic Out of Scope Refusal](<img width="1917" height="866" alt="Screenshot 2026-12-02 055810" src="https://github.com/user-attachments/assets/1d0542ce-d133-453a-8e58-71c1dc6bf474" />
+) |
 | Synthesizes Pediatric vs. Adult Diabetic Ketoacidosis (DKA) criteria strictly from retrieved StatPearls chunks. | Detects non-medical query (`"who is nasa academy"`, `Top Rerank: 0.0008`) and triggers Gate Refusal. | Detects non-medical Arabic query (`"مين محمد صلاح"`, `Top Rerank: 0.0150`) and declines in Arabic cleanly. |
 
 > **Note on Screenshot Paths:** Save your UI screenshots under `assets/` (e.g., `assets/screenshot_ui_overview.png`, `assets/screenshot_dka.png`, `assets/screenshot_refusal_en.png`, `assets/screenshot_refusal_ar.png`) or update the `src` paths above to match your repository folder.
