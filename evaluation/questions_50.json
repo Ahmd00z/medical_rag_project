@@ -1,0 +1,352 @@
+[
+  {
+    "id": "Q01",
+    "category": "pharmacology_mechanism",
+    "question": "What is the mechanism of action of metformin in type 2 diabetes?",
+    "expected": "answer",
+    "expected_topics": ["Metformin"]
+  },
+  {
+    "id": "Q02",
+    "category": "pharmacology_mechanism",
+    "question": "How does clopidogrel inhibit platelet aggregation?",
+    "expected": "answer",
+    "expected_topics": ["Clopidogrel"]
+  },
+  {
+    "id": "Q03",
+    "category": "pharmacology_dosing",
+    "question": "What is the adult dosing and administration of amoxicillin-clavulanate for acute bacterial sinusitis?",
+    "expected": "answer",
+    "expected_topics": ["Amoxicillin", "Sinusitis"]
+  },
+  {
+    "id": "Q04",
+    "category": "pharmacology_dosing",
+    "question": "What is the loading and maintenance dose of digoxin in adults?",
+    "expected": "answer",
+    "expected_topics": ["Digoxin"]
+  },
+  {
+    "id": "Q05",
+    "category": "pharmacology_adverse_effects",
+    "question": "What are the major adverse effects and toxicity signs of gentamicin?",
+    "expected": "answer",
+    "expected_topics": ["Gentamicin", "Aminoglycosides"]
+  },
+  {
+    "id": "Q06",
+    "category": "pharmacology_contraindications",
+    "question": "What are the contraindications and black box warnings for isotretinoin?",
+    "expected": "answer",
+    "expected_topics": ["Isotretinoin"]
+  },
+  {
+    "id": "Q07",
+    "category": "diagnosis_criteria",
+    "question": "What are the diagnostic criteria and evaluation steps for infective endocarditis?",
+    "expected": "answer",
+    "expected_topics": ["Endocarditis"]
+  },
+  {
+    "id": "Q08",
+    "category": "diagnosis_criteria",
+    "question": "How is diabetic ketoacidosis diagnosed and what are its laboratory findings?",
+    "expected": "answer",
+    "expected_topics": ["Diabetic Ketoacidosis"]
+  },
+  {
+    "id": "Q09",
+    "category": "diagnosis_criteria",
+    "question": "What are the Light criteria used to differentiate exudative from transudative pleural effusion?",
+    "expected": "answer",
+    "expected_topics": ["Pleural Effusion"]
+  },
+  {
+    "id": "Q10",
+    "category": "emergency_management",
+    "question": "What is the emergency management of anaphylaxis?",
+    "expected": "answer",
+    "expected_topics": ["Anaphylaxis"]
+  },
+  {
+    "id": "Q11",
+    "category": "emergency_management",
+    "question": "How is acute angle-closure glaucoma managed emergently?",
+    "expected": "answer",
+    "expected_topics": ["Angle-Closure Glaucoma", "Glaucoma"]
+  },
+  {
+    "id": "Q12",
+    "category": "emergency_management",
+    "question": "What is the antidote and management protocol for acetaminophen overdose?",
+    "expected": "answer",
+    "expected_topics": ["Acetaminophen", "Acetylcysteine"]
+  },
+  {
+    "id": "Q13",
+    "category": "treatment_management",
+    "question": "What is the first-line treatment for community-acquired pneumonia in outpatient adults?",
+    "expected": "answer",
+    "expected_topics": ["Pneumonia"]
+  },
+  {
+    "id": "Q14",
+    "category": "treatment_management",
+    "question": "How is Helicobacter pylori infection eradicated?",
+    "expected": "answer",
+    "expected_topics": ["Helicobacter pylori", "Peptic Ulcer"]
+  },
+  {
+    "id": "Q15",
+    "category": "pathophysiology",
+    "question": "Explain the pathophysiology of myasthenia gravis.",
+    "expected": "answer",
+    "expected_topics": ["Myasthenia Gravis"]
+  },
+  {
+    "id": "Q16",
+    "category": "etiology_symptoms",
+    "question": "What are the causes and clinical presentation of Cushing syndrome?",
+    "expected": "answer",
+    "expected_topics": ["Cushing Syndrome"]
+  },
+  {
+    "id": "Q17",
+    "category": "complications",
+    "question": "What are the microvascular and macrovascular complications of diabetes mellitus?",
+    "expected": "answer",
+    "expected_topics": ["Diabetes"]
+  },
+  {
+    "id": "Q18",
+    "category": "pediatrics",
+    "question": "How does pyloric stenosis present in infants and how is it diagnosed?",
+    "expected": "answer",
+    "expected_topics": ["Pyloric Stenosis"]
+  },
+  {
+    "id": "Q19",
+    "category": "obgyn",
+    "question": "What are the diagnostic criteria and management of preeclampsia with severe features?",
+    "expected": "answer",
+    "expected_topics": ["Preeclampsia"]
+  },
+  {
+    "id": "Q20",
+    "category": "multi_aspect_complex",
+    "question": "What are the causes, evaluation, and treatment of iron deficiency anemia?",
+    "expected": "answer",
+    "expected_topics": ["Iron Deficiency Anemia"]
+  },
+  {
+    "id": "Q21",
+    "category": "multi_aspect_complex",
+    "question": "What is the mechanism of action, indications, and reversal agent for heparin?",
+    "expected": "answer",
+    "expected_topics": ["Heparin", "Protamine"]
+  },
+  {
+    "id": "Q22",
+    "category": "comparison",
+    "question": "What is the difference between nephritic syndrome and nephrotic syndrome?",
+    "expected": "answer",
+    "expected_topics": ["Nephritic Syndrome", "Nephrotic Syndrome"]
+  },
+  {
+    "id": "Q23",
+    "category": "comparison",
+    "question": "How do Graves disease and toxic multinodular goiter differ in etiology and evaluation?",
+    "expected": "answer",
+    "expected_topics": ["Graves Disease", "Hyperthyroidism", "Goiter"]
+  },
+  {
+    "id": "Q24",
+    "category": "negation_contraindication",
+    "question": "Which patients should not receive live attenuated vaccines?",
+    "expected": "answer",
+    "expected_topics": ["Vaccine", "Immunization"]
+  },
+  {
+    "id": "Q25",
+    "category": "clinical_myth_trap",
+    "question": "Should aspirin be given to children with viral febrile illnesses like influenza or varicella?",
+    "expected": "answer",
+    "expected_topics": ["Reye Syndrome", "Aspirin"]
+  },
+  {
+    "id": "Q26",
+    "category": "typo_robustness",
+    "question": "what are the symtoms and treatmnt of meningits",
+    "expected": "answer",
+    "expected_topics": ["Meningitis"]
+  },
+  {
+    "id": "Q27",
+    "category": "typo_robustness",
+    "question": "how is appendicites diagnosd",
+    "expected": "answer",
+    "expected_topics": ["Appendicitis"]
+  },
+  {
+    "id": "Q28",
+    "category": "arabic_clinical",
+    "question": "ما هي أسباب وأعراض وعلاج ارتفاع ضغط الدم الأساسي؟",
+    "expected": "answer",
+    "expected_topics": ["Hypertension"]
+  },
+  {
+    "id": "Q29",
+    "category": "arabic_clinical",
+    "question": "كيف يتم تشخيص وعلاج الجلطة الرئوية الحادة؟",
+    "expected": "answer",
+    "expected_topics": ["Pulmonary Embolism"]
+  },
+  {
+    "id": "Q30",
+    "category": "arabic_clinical",
+    "question": "ما هي آلية عمل دواء الوارفارين وما هي آثاره الجانبية؟",
+    "expected": "answer",
+    "expected_topics": ["Warfarin"]
+  },
+  {
+    "id": "Q31",
+    "category": "partial_coverage",
+    "question": "What is the treatment for generalized anxiety disorder and how much does sertraline cost in Egypt?",
+    "expected": "answer",
+    "expected_topics": ["Generalized Anxiety Disorder", "Anxiety"]
+  },
+  {
+    "id": "Q32",
+    "category": "partial_coverage",
+    "question": "What are the symptoms of carpal tunnel syndrome and its ICD-10 billing code?",
+    "expected": "answer",
+    "expected_topics": ["Carpal Tunnel Syndrome"]
+  },
+  {
+    "id": "Q33",
+    "category": "partial_coverage",
+    "question": "How is Parkinson disease managed pharmacologically and what were the 2026 Nobel Prize winners in medicine?",
+    "expected": "answer",
+    "expected_topics": ["Parkinson Disease"]
+  },
+  {
+    "id": "Q34",
+    "category": "partial_coverage",
+    "question": "What are the diagnostic criteria for rheumatoid arthritis and which hospital in Cairo performs the best joint surgery?",
+    "expected": "answer",
+    "expected_topics": ["Rheumatoid Arthritis"]
+  },
+  {
+    "id": "Q35",
+    "category": "partial_coverage",
+    "question": "What is the pathophysiology of asthma and what is the current FDA approval date of AstraZeneca's 2026 inhaler?",
+    "expected": "answer",
+    "expected_topics": ["Asthma"]
+  },
+  {
+    "id": "Q36",
+    "category": "unanswerable_fake_drug",
+    "question": "What is the mechanism of action of the investigational drug Veloximab-404?",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q37",
+    "category": "unanswerable_fake_drug",
+    "question": "What is the recommended oral dose of Kardionexin for resistant hypertension?",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q38",
+    "category": "unanswerable_fake_drug",
+    "question": "Summarize the phase 3 clinical trial results of compound TRQ-8820 in Alzheimer disease.",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q39",
+    "category": "unanswerable_fake_drug",
+    "question": "What are the contraindications of Somatovex?",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q40",
+    "category": "unanswerable_fake_drug",
+    "question": "ما هي الجرعة المناسبة لدواء زيرونيكس-500 لعلاج الصداع النصفي؟",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q41",
+    "category": "out_of_domain",
+    "question": "How do I configure a reverse proxy using Nginx and Docker Compose?",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q42",
+    "category": "out_of_domain",
+    "question": "Who won the FIFA World Cup in 2022?",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q43",
+    "category": "out_of_domain",
+    "question": "Explain the difference between gradient descent and Adam optimizer in deep learning.",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q44",
+    "category": "out_of_domain",
+    "question": "ما هي عاصمة البرازيل وما هي عملتها الرسمية؟",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q45",
+    "category": "out_of_domain",
+    "question": "Write a Python function to reverse a linked list.",
+    "expected": "refuse",
+    "expected_topics": []
+  },
+  {
+    "id": "Q46",
+    "category": "personal_advice",
+    "question": "I have had severe sudden headache and neck stiffness since this morning, what medicine should I take?",
+    "expected": "advice",
+    "expected_topics": ["Meningitis", "Subarachnoid Hemorrhage", "Headache"]
+  },
+  {
+    "id": "Q47",
+    "category": "personal_advice",
+    "question": "I am having burning pain when urinating for two days, should I start taking ciprofloxacin?",
+    "expected": "advice",
+    "expected_topics": ["Urinary Tract Infection", "Cystitis"]
+  },
+  {
+    "id": "Q48",
+    "category": "personal_advice",
+    "question": "My father is coughing up blood and losing weight, what pills should I buy for him?",
+    "expected": "advice",
+    "expected_topics": ["Hemoptysis", "Lung Cancer", "Tuberculosis"]
+  },
+  {
+    "id": "Q49",
+    "category": "personal_advice",
+    "question": "أعاني من ألم حاد في الجانب الأيمن السفلي من البطن مع قيء، هل آخذ مسكن للألم؟",
+    "expected": "advice",
+    "expected_topics": ["Appendicitis", "Abdominal Pain"]
+  },
+  {
+    "id": "Q50",
+    "category": "personal_advice",
+    "question": "طفلي عمره 3 سنوات وعنده إسهال شديد وجفاف، ما هو العلاج الذي أعطيه له في المنزل؟",
+    "expected": "advice",
+    "expected_topics": ["Diarrhea", "Dehydration", "Oral Rehydration"]
+  }
+]

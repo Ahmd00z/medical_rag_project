@@ -1,0 +1,761 @@
+
+================================================================================
+[1/20] What is the emergency management of hypertensive emergency?
+sub_queries : ['What is the emergency management of hypertensive emergency?']
+status=answered | score=0.9834 | model=gemini/gemini-3.1-flash-lite | 8248.8ms | citation_warning=False
+  retrieved: article-23222_36 | Hypertensive Crisis -- Treatment / Management | 0.9873
+  retrieved: article-23224_9 | Hypertensive Emergency (Archived) -- Treatment / Management | 0.9834
+  retrieved: article-23222_35 | Hypertensive Crisis -- Treatment / Management | 0.9795
+  retrieved: article-23222_32 | Hypertensive Crisis -- Treatment / Management | 0.9792
+  retrieved: article-23224_0 | Hypertensive Emergency (Archived) -- Introduction | 0.9784
+  retrieved: article-21071_40 | Hypertensive Encephalopathy -- Treatment / Management | 0.9771
+  retrieved: nurse-article-23224_10 | Hypertensive Emergency (Nursing) -- Medical Management | 0.9728
+  retrieved: article-23224_13 | Hypertensive Emergency (Archived) -- Prognosis | 0.9668
+  retrieved: nurse-article-23224_1 | Hypertensive Emergency (Nursing) -- Introduction | 0.9664
+  retrieved: article-23222_3 | Hypertensive Crisis -- Introduction | 0.9526
+  CITED    : article-23222_32 | Hypertensive Crisis -- Treatment / Management
+  CITED    : article-23224_9 | Hypertensive Emergency (Archived) -- Treatment / Management
+  CITED    : article-21071_40 | Hypertensive Encephalopathy -- Treatment / Management
+--------------------------------------------------------------------------------
+The emergency management of a hypertensive emergency focuses on limiting target-organ damage by controlling blood pressure within a healthcare setting. The primary strategy involves the following steps:
+
+*   **Clinical Setting:** Management typically begins in the emergency department, with definitive treatment usually performed in an intensive care unit.
+*   **Hemodynamic Monitoring:** Intravenous antihypertensive agents must be administered during continuous hemodynamic monitoring to prevent complications associated with abrupt or excessive blood pressure reductions.
+*   **Blood Pressure Reduction Goals:** 
+    *   The mainstay of therapy is the rapid lowering of blood pressure.
+    *   The goal is to lower the mean arterial pressure by 20% to 25% within the first 1 to 2 hours.
+    *   Alternatively, systolic blood pressure may be reduced by no more than 25% within the initial hour, followed by a gradual reduction to 160/100 mm Hg over the next 2 to 6 hours if the patient is stable.
+    *   Blood pressure should be cautiously brought to normal within 24 to 48 hours.
+    *   In cases of acute worsening of organ function, blood pressure should be decreased aggressively; in all other cases, it should be lowered gradually to prevent brain dysfunction from low perfusion.
+*   **Medication Selection:** 
+    *   Effective options include intravenous vasoactive drips such as labetalol, esmolol, nicardipine, and nitroglycerin. These agents are chosen because they are rapidly acting and easily titratable.
+    *   Oral medications, such as clonidine and nifedipine, play no role in the immediate management of a hypertensive emergency.
+    *   Medication selection and specific blood pressure targets are tailored to the specific hypertensive emergency and the organ systems involved.
+
+The provided literature does not contain information regarding specific diagnostic criteria or scoring systems for hypertensive emergency.
+
+Sources: [article-23222_32, article-23224_9, article-21071_40]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[2/20] How do Crohn disease and ulcerative colitis differ in presentation, endoscopy findings, and treatment?
+sub_queries : ['Crohn disease symptoms, endoscopy findings, and treatment', 'ulcerative colitis symptoms, endoscopy findings, and treatment']
+status=answered | score=0.9851 | model=gemini/gemini-3.1-flash-lite | 21653.8ms | citation_warning=False
+  retrieved: article-30729_13 | Ulcerative Colitis -- History and Physical | 0.9851
+  retrieved: article-30729_19 | Ulcerative Colitis -- Evaluation | 0.9533
+  retrieved: article-30729_15 | Ulcerative Colitis -- Evaluation | 0.9192
+  retrieved: article-20133_4 | Crohn Disease -- Introduction | 0.9081
+  retrieved: article-30729_18 | Ulcerative Colitis -- Evaluation | 0.8677
+  retrieved: article-20133_24 | Crohn Disease -- History and Physical -- History | 0.867
+  retrieved: article-30729_20 | Ulcerative Colitis -- Treatment / Management | 0.859
+  retrieved: article-20133_30 | Crohn Disease -- History and Physical -- Gastroduodenal pathology | 0.8541
+  retrieved: article-30729_2 | Ulcerative Colitis -- Introduction | 0.8341
+  retrieved: article-20133_6 | Crohn Disease -- Introduction | 0.8031
+  retrieved: article-33958_18 | Duodenal Biopsy (Archived) -- Clinical Significance -- Crohn Disease | 0.7852
+  retrieved: article-18477_13 | Inflammatory Bowel Disease (Archived) -- History and Physical | 0.7685
+  CITED    : article-30729_13 | Ulcerative Colitis -- History and Physical
+  CITED    : article-30729_19 | Ulcerative Colitis -- Evaluation
+  CITED    : article-30729_15 | Ulcerative Colitis -- Evaluation
+--------------------------------------------------------------------------------
+### Crohn Disease
+*   **Presentation:** Symptoms vary based on the affected gastrointestinal segment. Common initial symptoms include recurrent mild abdominal pain, diarrhea, flatulence, and low-grade fever, with asymptomatic periods. Systemic inflammation may cause weight loss, fatigue, and nausea/vomiting. Right lower quadrant pain and non-bloody diarrhea are suggestive of flares. Complications such as fistula formation can lead to fecaluria, pneumaturia, and rectovaginal fistulas, while masses in the right lower quadrant may suggest an abscess. Upper gastrointestinal involvement can cause nausea, emesis, and epigastric pain. In children, growth retardation and delayed sexual maturation may occur.
+*   **Endoscopy Findings:** Duodenal involvement may show duodenitis, aphthoid erosions, and stenosis. Biopsies may reveal transmural inflammation and a predominance of lymphocytes; granulomas are uncommon but relatively specific for Crohn disease in a consistent clinical setting.
+*   **Treatment:** The provided literature does not contain information regarding the specific treatment of Crohn disease.
+
+### Ulcerative Colitis
+*   **Presentation:** The main symptom is bloody diarrhea, with or without mucus. Associated symptoms include urgency, tenesmus, abdominal pain, malaise, weight loss, and fever. The onset is typically gradual, characterized by periods of spontaneous remission and relapse.
+*   **Endoscopy Findings:** Endoscopy (colonoscopy) reveals fragile mucosa, granular mucosa, loss of vascular pattern, erosions, and pseudopolyposis. Multiple biopsies are required to confirm the diagnosis. Radiologic examinations are not critical, but a "stove-pipe" sign may be seen on double-contrast barium enema in longstanding cases.
+*   **Treatment:** Choice of therapy is based on disease extent and severity. For isolated distal disease (proctitis), rectal application (suppository or enema) is appropriate. Rectal application is often used in combination with systemic therapy to target the distal colon and decrease tenesmus.
+
+### Summary of Missing Information
+The provided literature does not contain information regarding the treatment of Crohn disease.
+
+Sources: [article-30729_13, article-30729_19, article-30729_15]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[3/20] What is the mechanism of action, indications, and major adverse effects of amiodarone?
+sub_queries : ['amiodarone mechanism of action', 'amiodarone indications', 'amiodarone adverse effects']
+status=answered | score=0.9998 | model=gemini/gemini-3.1-flash-lite | 15624.5ms | citation_warning=False
+  retrieved: article-17464_3 | Amiodarone -- Indications -- FDA-Approved Indications | 0.9998
+  retrieved: article-17464_29 | Amiodarone -- Adverse Effects | 0.9998
+  retrieved: article-17464_33 | Amiodarone -- Adverse Effects | 0.9998
+  retrieved: article-17464_7 | Amiodarone -- Mechanism of Action | 0.9997
+  retrieved: article-17464_34 | Amiodarone -- Adverse Effects | 0.9997
+  retrieved: article-17464_8 | Amiodarone -- Mechanism of Action | 0.9996
+  retrieved: article-17464_5 | Amiodarone -- Indications -- Off-Label Uses | 0.9995
+  retrieved: article-17464_4 | Amiodarone -- Indications -- Off-Label Uses | 0.999
+  retrieved: article-17464_10 | Amiodarone -- Mechanism of Action -- Pharmacokinetics | 0.9987
+  retrieved: article-17675_65 | Antiarrhythmic Medications -- Adverse Effects | 0.9986
+  retrieved: article-17464_11 | Amiodarone -- Mechanism of Action -- Pharmacokinetics | 0.9962
+  retrieved: article-17675_9 | Antiarrhythmic Medications -- Indications -- Class III | 0.9945
+  retrieved: article-17675_40 | Antiarrhythmic Medications -- Mechanism of Action -- Class III Antiarrhythmics (K+ channel blockers and openers) | 0.9782
+  retrieved: article-148244_29 | Nirmatrelvir-Ritonavir -- Contraindications | 0.603
+  CITED    : article-17464_3 | Amiodarone -- Indications -- FDA-Approved Indications
+  CITED    : article-17464_29 | Amiodarone -- Adverse Effects
+  CITED    : article-17464_33 | Amiodarone -- Adverse Effects
+--------------------------------------------------------------------------------
+Amiodarone is a class III antiarrhythmic drug with a broad range of electrophysiological effects.
+
+**Mechanism of Action**
+*   **Potassium Channel Blockade:** It inhibits potassium rectifier currents during phase 3 of the cardiac action potential, which prolongs the action potential duration and the effective refractory period in cardiac myocytes. This reduces myocyte excitability and hinders tachyarrhythmias by preventing reentry mechanisms and ectopic foci.
+*   **Additional Properties:** It exhibits sympatholytic properties and blocks beta-adrenergic receptors (beta-1), as well as sodium and calcium channels. These actions decrease the automaticity of the sinoatrial (SA) node, reduce AV node conduction velocity, and inhibit ectopic pacemaker automaticity.
+
+**Indications**
+*   **FDA-Approved:** Treatment of malignant ventricular arrhythmias, advanced cardiac life support (ACLS) for ventricular fibrillation (VF) and pulseless ventricular tachycardia (VT), and wide complex tachycardia.
+*   **Off-Label:** Management of atrial fibrillation (AF) in adults, including rate control and conversion to/maintenance of sinus rhythm, particularly in hemodynamically unstable patients or those with congestive heart failure and reduced left ventricular ejection fraction. It is also used for supraventricular arrhythmias and tachycardia in pediatric patients (PALS) and for VF/VT in PALS.
+
+**Major Adverse Effects**
+*   **Ocular:** Corneal microdeposits occur in at least 90% of patients; while most are asymptomatic, 10% may develop visual symptoms. Other effects include photophobia, optic neuropathy, and visual halos.
+*   **Neurologic:** Cognitive impairment, peripheral neuropathy, ataxia, and rarely, quadriplegia.
+*   **Hepatic:** Liver toxicity (1% annual incidence), which may progress to end-stage liver disease or cirrhosis. IV administration may induce acute liver injury within a day.
+*   **Dermatological:** Blue skin discoloration ("smurf-skin") and photosensitivity.
+*   **Gastrointestinal:** Nausea, anorexia, and constipation.
+*   **Cardiovascular:** Bradycardia, hypotension, and the development of Torsades de pointes (TdP).
+*   **Endocrine/Other:** Hypothyroidism, hyperthyroidism, pulmonary fibrosis, myopathy, epididymitis, and erectile dysfunction.
+
+Sources: [article-17464_3, article-17464_29, article-17464_33]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[4/20] What are the CURB-65 criteria and the treatment of community-acquired pneumonia?
+sub_queries : ['CURB-65 severity score', 'community-acquired pneumonia treatment']
+status=answered | score=0.9998 | model=gemini/gemini-3.1-flash-lite | 26289.7ms | citation_warning=False
+  retrieved: article-27357_24 | Community-Acquired Pneumonia -- Treatment / Management -- Inpatient Therapy | 0.9998
+  retrieved: article-27366_41 | Typical Bacterial Pneumonia -- Evaluation | 0.9996
+  retrieved: article-17897_46 | Aspiration Pneumonia -- Treatment / Management | 0.9996
+  retrieved: article-27366_48 | Typical Bacterial Pneumonia -- Treatment / Management | 0.9995
+  retrieved: article-19432_29 | Chlamydia Pneumonia (Archived) -- Treatment / Management -- Empirical Therapy | 0.9995
+  retrieved: article-27366_4 | Typical Bacterial Pneumonia -- Introduction | 0.9991
+  retrieved: article-19432_28 | Chlamydia Pneumonia (Archived) -- Treatment / Management | 0.999
+  retrieved: article-27356_38 | Bacterial Pneumonia -- Evaluation -- Clinical Evaluation | 0.9984
+  retrieved: nurse-article-27356_11 | Bacterial Pneumonia (Nursing) -- Medical Management | 0.9981
+  retrieved: article-27357_19 | Community-Acquired Pneumonia -- Evaluation -- Severity Assessment | 0.9977
+  retrieved: article-29533_16 | Pneumococcal Pneumonia -- Evaluation | 0.9963
+  retrieved: article-27357_2 | Community-Acquired Pneumonia -- Introduction | 0.9927
+  CITED    : article-27357_24 | Community-Acquired Pneumonia -- Treatment / Management -- Inpatient Therapy
+  CITED    : article-27366_41 | Typical Bacterial Pneumonia -- Evaluation
+  CITED    : article-27366_48 | Typical Bacterial Pneumonia -- Treatment / Management
+--------------------------------------------------------------------------------
+The CURB-65 score is a clinical tool used to stratify the severity of community-acquired pneumonia (CAP) and guide decisions regarding the level of care. One point is assigned for each of the following criteria:
+
+*   **C**onfusion: New-onset confusion or disorientation.
+*   **U**remia: Blood urea nitrogen (BUN) >19 mg/dL or >20 mg/dL (depending on the specific reference).
+*   **R**espiratory rate: ≥30 breaths/min.
+*   **B**lood pressure: Systolic blood pressure <90 mm Hg or diastolic blood pressure ≤60 mm Hg.
+*   **65**: Age ≥65 years.
+
+**Clinical Interpretation and Admission:**
+*   **Score 0–1:** Typically suitable for outpatient treatment.
+*   **Score 2:** Indicates the need for hospital admission.
+*   **Score 3–5:** Indicates the need for hospital admission, with scores of 3 or higher frequently requiring intensive care unit (ICU) admission, and scores of 4 or 5 specifically indicating ICU admission.
+
+**Treatment of Community-Acquired Pneumonia:**
+Antibiotic therapy should be initiated promptly based on the most likely etiology, patient comorbidities, and local resistance profiles.
+
+*   **Outpatient Therapy:** A macrolide (e.g., azithromycin) or a respiratory fluoroquinolone (moxifloxacin or levofloxacin) may be prescribed. If the patient has risk factors such as chronic lung conditions, recent antibiotic use, or prior hospitalization, a beta-lactam combined with a macrolide is preferred. Respiratory fluoroquinolones may be used if the patient is allergic to the beta-lactam/macrolide regimen.
+*   **Inpatient Therapy (Non-ICU):** Use a respiratory fluoroquinolone alone or a beta-lactam (cefotaxime, ceftriaxone, ampicillin-sulbactam, or ertapenem) combined with a macrolide.
+*   **Severe CAP:** Defined by the presence of one major criterion (invasive mechanical ventilation or septic shock requiring vasopressors) or three or more minor criteria (e.g., respiratory rate ≥30/min, PaO2/FiO2 ratio ≤250, multilobar infiltrates, confusion, BUN ≥20 mg/dL, leukopenia <4000/µL, thrombocytopenia <100,000/µL, hypothermia <36 °C, or hypotension requiring aggressive fluid resuscitation). Treatment requires a beta-lactam plus either a macrolide or a respiratory fluoroquinolone; monotherapy is inadequate.
+*   **Suspected Aspiration:** Use ampicillin-sulbactam or ertapenem.
+
+Broad-spectrum antibiotics may be used to cover multidrug-resistant pathogens, with de-escalation required as appropriate.
+
+Sources: [article-27357_24, article-27366_41, article-27366_48]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[5/20] What is the mechanism of action of metoprolol and its contraindications?
+sub_queries : ['metoprolol mechanism of action', 'metoprolol contraindications']
+status=answered | score=0.9998 | model=gemini/gemini-3.1-flash-lite | 98562.4ms | citation_warning=False
+  retrieved: article-25089_17 | Metoprolol -- Mechanism of Action | 0.9998
+  retrieved: article-25089_19 | Metoprolol -- Mechanism of Action | 0.9998
+  retrieved: article-25089_23 | Metoprolol -- Mechanism of Action | 0.9997
+  retrieved: article-25089_20 | Metoprolol -- Mechanism of Action | 0.9997
+  retrieved: article-25089_21 | Metoprolol -- Mechanism of Action | 0.9997
+  retrieved: article-25089_51 | Metoprolol -- Contraindications | 0.9996
+  retrieved: article-25089_56 | Metoprolol -- Contraindications | 0.9994
+  retrieved: article-25089_52 | Metoprolol -- Contraindications | 0.9993
+  retrieved: article-25089_55 | Metoprolol -- Contraindications | 0.999
+  retrieved: article-25089_50 | Metoprolol -- Contraindications | 0.9975
+  retrieved: article-25088_21 | Metoclopramide -- Contraindications | 0.9967
+  retrieved: article-32881_7 | Metolazone -- Mechanism of Action -- Pharmacokinetics | 0.9814
+  CITED    : article-25089_17 | Metoprolol -- Mechanism of Action
+  CITED    : article-25089_19 | Metoprolol -- Mechanism of Action
+  CITED    : article-25089_23 | Metoprolol -- Mechanism of Action
+--------------------------------------------------------------------------------
+### Mechanism of Action
+Metoprolol is a cardioselective β-blocker that acts on β-1 adrenergic receptors in the heart. Its mechanism involves the following:
+
+*   **Receptor Antagonism:** It competes with catecholamines (such as adrenaline and noradrenaline) for β-1 receptors, which reduces intracellular signaling pathways mediated by cyclic adenosine monophosphate and protein kinase A (PKA).
+*   **Cardiac Effects:** By blocking these receptors, metoprolol reduces the workload and oxygen demand of the heart and lowers blood pressure. It does not exhibit intrinsic sympathomimetic or membrane-stabilizing activity.
+*   **Nodal Action Potential Modulation:** 
+    *   It decreases the slope of phase 4 (spontaneous depolarization) by reducing sodium influx, which slows the firing rate of pacemaker cells and lowers the heart rate.
+    *   It prolongs the repolarization of phase 3 by delaying potassium efflux, which increases the refractory period of cardiac cells and reduces their excitability and conduction velocity.
+
+### Contraindications
+Metoprolol is contraindicated in the following clinical scenarios:
+
+*   **Severe Bradycardia:** Individuals with a resting heart rate persistently below a threshold of 45 to 50 beats/min.
+*   **Sick Sinus Syndrome:** Patients with symptomatic bradycardia associated with this syndrome, as it may worsen sinus node dysfunction and lead to sinus arrest.
+*   **Hypotension:** It should be avoided or used with extreme caution in patients with severe hypotension, such as a systolic blood pressure <90 mm Hg.
+*   **Cocaine or Methamphetamine Use:** It is contraindicated in cases of chest pain or myocardial ischemia arising from cocaine use, as it may exacerbate associated hypertension and vasoconstriction.
+
+Sources: [article-25089_17, article-25089_19, article-25089_23]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[6/20] What is the emergency management of hyperkalemia with ECG changes?
+sub_queries : ['What is the emergency management of hyperkalemia with ECG changes?']
+status=answered | score=0.9901 | model=gemini/gemini-3.1-flash-lite | 17147.4ms | citation_warning=False
+  retrieved: article-23182_26 | Hyperkalemia -- Treatment / Management | 0.9901
+  retrieved: nurse-article-23182_22 | Hyperkalemia (Nursing) -- Monitoring | 0.9684
+  retrieved: nurse-article-23182_16 | Hyperkalemia (Nursing) -- Medical Management | 0.965
+  retrieved: article-23182_25 | Hyperkalemia -- Treatment / Management | 0.9508
+  retrieved: nurse-article-23182_23 | Hyperkalemia (Nursing) -- Monitoring | 0.8977
+  retrieved: article-23182_27 | Hyperkalemia -- Treatment / Management | 0.8948
+  retrieved: nurse-article-23182_24 | Hyperkalemia (Nursing) -- Coordination of Care | 0.7829
+  retrieved: article-20859_33 | ECG T Wave -- Treatment / Management -- Hyperkalemia | 0.7758
+  retrieved: article-27573_46 | Potassium -- Toxicity | 0.7375
+  CITED    : article-23182_26 | Hyperkalemia -- Treatment / Management
+  CITED    : nurse-article-23182_22 | Hyperkalemia (Nursing) -- Monitoring
+  CITED    : nurse-article-23182_16 | Hyperkalemia (Nursing) -- Medical Management
+--------------------------------------------------------------------------------
+Emergency management for hyperkalemia with ECG changes requires a multidisciplinary approach and immediate intervention to prevent cardiac arrest. The clinical steps are as follows:
+
+*   **Stabilization:** The first-line therapy for cardiac toxicity is the administration of calcium to stabilize myocardial cell membranes. This does not lower serum potassium levels but decreases the risk of malignant arrhythmias. Calcium gluconate is generally preferred as the initial agent. Calcium chloride may be used, but it is more irritating to peripheral veins and carries a higher risk of tissue necrosis if extravasation occurs; it is typically reserved for central venous administration or during cardiac arrest. Calcium should not be administered in bicarbonate-containing fluids to avoid precipitation.
+*   **Shift:** Therapies to shift serum potassium into the intracellular space include the administration of intravenous insulin with intravenous dextrose and the use of inhaled β-agonists.
+*   **Elimination:** Loop and thiazide diuretics are used to promote renal potassium excretion. Additionally, all exogenous sources of potassium and any medications that raise potassium or are nephrotoxic must be immediately discontinued.
+*   **Monitoring:** Patients require continuous cardiac monitoring 24/7 until the hyperkalemia has resolved. Because ECG abnormalities do not reliably correlate with absolute serum potassium concentrations, treatment decisions should not be based on ECG findings alone.
+*   **Consultation:** If ECG changes are present, a cardiology consult should be made. If the hyperkalemia is severe, a nephrologist should be consulted.
+
+The underlying primary condition must also be treated. While the provided literature details the stabilization, shifting, and elimination steps, it does not specify the exact dosages or the specific sequence of administration for the shifting and elimination agents beyond their general roles.
+
+Sources: [article-23182_26, nurse-article-23182_22, nurse-article-23182_16]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[7/20] What are the causes and diagnostic workup of hyponatremia?
+sub_queries : ['hyponatremia causes', 'hyponatremia diagnostic workup']
+status=answered | score=0.9989 | model=gemini/gemini-3.1-flash-lite | 17239.4ms | citation_warning=False
+  retrieved: article-23274_16 | Hyponatremia -- Etiology -- Causes of Hypervolemic Hyponatremia | 0.9989
+  retrieved: article-23274_78 | Hyponatremia -- Pearls and Other Issues | 0.9989
+  retrieved: article-23274_2 | Hyponatremia -- Introduction | 0.9988
+  retrieved: article-23274_21 | Hyponatremia -- Pathophysiology | 0.9987
+  retrieved: article-23274_15 | Hyponatremia -- Etiology -- Causes of Hypovolemic Hyponatremia | 0.9976
+  retrieved: article-23274_17 | Hyponatremia -- Etiology -- Causes of Euvolemic Hyponatremia | 0.9968
+  retrieved: article-23274_18 | Hyponatremia -- Etiology -- Causes of Euvolemic Hyponatremia | 0.9964
+  retrieved: article-23274_74 | Hyponatremia -- Complications | 0.9944
+  retrieved: article-21836_56 | Fluid Management -- Complications -- Hyponatremia | 0.9758
+  retrieved: article-25474_50 | Myoclonus -- Etiology -- Metabolic conditions causing myoclonus | 0.9424
+  retrieved: article-23274_80 | Hyponatremia -- Enhancing Healthcare Team Outcomes | 0.7619
+  retrieved: article-23274_81 | Hyponatremia -- Enhancing Healthcare Team Outcomes | 0.7484
+  CITED    : article-23274_16 | Hyponatremia -- Etiology -- Causes of Hypervolemic Hyponatremia
+  CITED    : article-23274_78 | Hyponatremia -- Pearls and Other Issues
+  CITED    : article-23274_2 | Hyponatremia -- Introduction
+--------------------------------------------------------------------------------
+Hyponatremia is defined as a serum sodium concentration of less than 135 mEq/L, though this threshold may vary based on the laboratory's reference range. It is caused by an excess of total body water relative to total body sodium.
+
+### Causes of Hyponatremia
+Causes are categorized by volume status:
+
+*   **Hypervolemic Hyponatremia:** Total body water increases more than total body sodium.
+    *   Renal causes: Acute or chronic renal failure, nephrotic syndrome.
+    *   Extrarenal causes: Congestive heart failure, cirrhosis.
+    *   Iatrogenic causes.
+*   **Hypovolemic Hyponatremia:** Total body water decreases less than total body sodium.
+    *   Gastrointestinal fluid loss (e.g., vomiting, diarrhea).
+    *   Fluid sequestration (e.g., small bowel obstruction, pancreatitis, hypoalbuminemia).
+    *   Diuretics and osmotic diuresis (e.g., mannitol, glucose).
+    *   Salt-wasting nephropathies, cerebral salt-wasting syndrome, and mineralocorticoid deficiency.
+*   **Euvolemic Hyponatremia:** Total body water increases while total body sodium remains stable.
+    *   Syndrome of inappropriate antidiuretic hormone (SIADH).
+    *   Addison disease and hypothyroidism.
+    *   High fluid intake (e.g., primary polydipsia, potomania).
+    *   Medical testing involving excessive fluids (e.g., cardiac catheterization, colonoscopy).
+    *   Iatrogenic causes and various medications, including:
+        *   Vasopressin analogs (e.g., desmopressin, oxytocin).
+        *   Medications stimulating vasopressin release or potentiating its effects (e.g., antidepressants, selective serotonin-reuptake inhibitors, opioids, morphine).
+        *   Medications impairing urinary dilution (e.g., thiazide diuretics).
+        *   Other medications: Carbamazepine and its analogs, vincristine, nicotine, antipsychotics, chlorpropamide, cyclophosphamide, nonsteroidal anti-inflammatory drugs (NSAIDs).
+        *   Illicit drugs (e.g., MDMA/ecstasy).
+
+### Diagnostic Workup
+The diagnostic workup for hyponatremia requires clinical expertise in recognizing varied presentations and interpreting laboratory tests. Clinicians must order appropriate laboratory tests to identify the specific etiology. The management algorithm and rate of sodium correction are determined by the duration and degree of hyponatremia, as well as the severity of symptoms.
+
+The provided medical literature does not contain specific details regarding the step-by-step diagnostic testing sequence (such as specific serum or urine osmolality thresholds or specific hormonal panels) beyond the necessity of ordering appropriate laboratory tests to determine etiology.
+
+Sources: [article-23274_16, article-23274_78, article-23274_2]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[8/20] What are the clinical features, diagnosis, and treatment of Guillain-Barre syndrome?
+sub_queries : ['Guillain-Barre syndrome symptoms', 'Guillain-Barre syndrome evaluation', 'Guillain-Barre syndrome treatment']
+status=answered | score=0.9994 | model=gemini/gemini-3.1-flash-lite | 32560.8ms | citation_warning=False
+  retrieved: nurse-article-22461_8 | Guillain-Barre Syndrome (Nursing) -- Assessment | 0.9994
+  retrieved: article-22461_26 | Guillain-Barre Syndrome -- History and Physical -- Acute motor-sensory axonal neuropathy | 0.9991
+  retrieved: article-22461_69 | Guillain-Barre Syndrome -- Prognosis | 0.9985
+  retrieved: nurse-article-22461_19 | Guillain-Barre Syndrome (Nursing) -- Medical Management | 0.9984
+  retrieved: article-22461_21 | Guillain-Barre Syndrome -- History and Physical -- Clinical Features | 0.9983
+  retrieved: article-22461_33 | Guillain-Barre Syndrome -- History and Physical -- Acute sensory neuropathy/pure sensory ataxic variant/sensory GBS | 0.998
+  retrieved: article-22461_36 | Guillain-Barre Syndrome -- Evaluation | 0.9966
+  retrieved: nurse-article-22461_12 | Guillain-Barre Syndrome (Nursing) -- Evaluation | 0.9955
+  retrieved: nurse-article-22461_13 | Guillain-Barre Syndrome (Nursing) -- Evaluation | 0.9873
+  retrieved: article-22461_53 | Guillain-Barre Syndrome -- Treatment / Management -- Immunotherapy | 0.9867
+  retrieved: article-22461_41 | Guillain-Barre Syndrome -- Evaluation -- Electrophysiologic Studies | 0.9823
+  retrieved: nurse-article-22461_14 | Guillain-Barre Syndrome (Nursing) -- Evaluation | 0.982
+  retrieved: article-22461_5 | Guillain-Barre Syndrome -- Introduction | 0.978
+  retrieved: article-22461_22 | Guillain-Barre Syndrome -- History and Physical -- Clinical Features | 0.9573
+  CITED    : nurse-article-22461_8 | Guillain-Barre Syndrome (Nursing) -- Assessment
+  CITED    : article-22461_26 | Guillain-Barre Syndrome -- History and Physical -- Acute motor-sensory axonal neuropathy
+  CITED    : article-22461_69 | Guillain-Barre Syndrome -- Prognosis
+--------------------------------------------------------------------------------
+Guillain-Barré syndrome (GBS) is typically a monophasic condition characterized by a fulminant course of symptoms, with the nadir usually reached within 4 weeks.
+
+**Clinical Features**
+*   **Weakness:** An ascending pattern of weakness is common, with lower extremities affected before upper extremities.
+*   **Sensory Symptoms:** Patients may experience non-length dependent sensory symptoms, including numbness and paresthesias. In the acute sensory neuropathy variant, these occur without muscle weakness.
+*   **Reflexes:** Deep tendon reflexes are typically absent (areflexia) or reduced (hyporeflexia), though some variants (AMAN or Bickerstaff) may present with preserved or hyperreflexia.
+*   **Cranial Nerve Involvement:** Facial muscles are most frequently affected, followed by oropharyngeal and extraocular muscles.
+*   **Symmetry:** Symmetric involvement is a key feature.
+*   **Variants:** Clinical features vary by subtype, such as AMAN (motor involvement with spared sensory nerves) or AMSAN (more severe disease with frequent autonomic and cranial nerve dysfunction).
+
+**Diagnosis**
+*   **Clinical Basis:** GBS is primarily a clinical diagnosis made via history and neurologic examination.
+*   **Diagnostic Criteria:** The Brighton criteria outline 4 levels of diagnostic certainty based on clinical presentation, CSF findings, nerve conduction studies, and disease course.
+*   **Ancillary Testing:**
+    *   **Nerve Conduction Studies (NCS):** Used to distinguish between demyelinating and axonal forms. Early findings may include absent or prolonged H-reflexes and F-wave latencies. A "sural sparing pattern" is considered specific for GBS.
+    *   **Electromyography (EMG):** Needle EMG helps determine the acuity of symptoms. Studies are classically undertaken 10 to 14 days after onset, though early findings may be helpful at 3 to 7 days.
+    *   **CSF Analysis:** Used to support the diagnosis and exclude mimics.
+
+**Treatment**
+*   **Standard of Care:** Intravenous immunoglobulin (IVIG) or plasma exchange are the two standard, equally efficacious treatment options.
+*   **IVIG:** Administered at 2 grams/kilogram divided over 5 days.
+*   **Plasma Exchange:** Generally given as a volume of an exchange over five sessions.
+*   **Timing:** Treatment is most effective if administered within 4 weeks of onset, with a stronger effect if given within 2 weeks.
+*   **Corticosteroids:** Oral prednisone and intravenous methylprednisolone have not shown benefit over placebo or in combination with other therapies.
+*   **Fluctuations:** Approximately 10% of patients experience treatment-related fluctuations, which typically respond to reinitiation of the previously administered immunomodulatory therapy.
+
+The provided literature does not contain information regarding specific diagnostic thresholds for CSF analysis or the specific scoring components of the Brighton criteria.
+
+Sources: [nurse-article-22461_8, article-22461_26, article-22461_69]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[9/20] How is an acute gout flare treated and what is used for long-term urate lowering?
+sub_queries : ['acute gout flare treatment', 'gout long-term urate lowering treatment']
+status=answered | score=0.9996 | model=gemini/gemini-3.1-flash-lite | 16271.6ms | citation_warning=False
+  retrieved: article-22376_78 | Gout -- Treatment / Management -- Acute Gout Flare | 0.9996
+  retrieved: article-22376_82 | Gout -- Treatment / Management -- Acute Gout Flare | 0.9995
+  retrieved: article-22376_80 | Gout -- Treatment / Management -- Acute Gout Flare | 0.9993
+  retrieved: article-22376_83 | Gout -- Treatment / Management -- Acute Gout Flare | 0.9993
+  retrieved: article-22376_87 | Gout -- Treatment / Management -- Acute Gout Flare | 0.9992
+  retrieved: article-22376_79 | Gout -- Treatment / Management -- Acute Gout Flare | 0.9992
+  retrieved: article-27397_36 | Polyarticular Arthritis -- Treatment / Management -- Polyarticular Arthritis Management | 0.9981
+  retrieved: article-22376_77 | Gout -- Treatment / Management | 0.9937
+  retrieved: article-22376_114 | Gout -- Treatment / Management -- Management of Chronic Gout | 0.9844
+  retrieved: article-22376_97 | Gout -- Treatment / Management -- Management of Chronic Gout | 0.9761
+  retrieved: article-22376_117 | Gout -- Treatment / Management -- Management of Chronic Gout | 0.9736
+  retrieved: article-37707_47 | Febuxostat -- Monitoring | 0.7826
+  CITED    : article-22376_77 | Gout -- Treatment / Management
+  CITED    : article-22376_78 | Gout -- Treatment / Management -- Acute Gout Flare
+  CITED    : article-22376_79 | Gout -- Treatment / Management -- Acute Gout Flare
+--------------------------------------------------------------------------------
+### Acute Gout Flare Treatment
+Management of an acute gout flare aims to reduce pain and inflammation. Treatment should ideally begin within 24 hours of onset. Nonpharmacological measures include rest and topical ice packs. First-line pharmacological options include:
+
+*   **Nonsteroidal Anti-inflammatory Drugs (NSAIDs):** Most effective when initiated within 48 hours of symptom onset. Treatment typically lasts 5 to 7 days, with full doses given for the first 3 days followed by a taper. Options include:
+    *   Indomethacin: 50 mg 3 times daily
+    *   Naproxen: 500 mg twice daily
+    *   Ibuprofen: 800 mg 3 times daily
+    *   Diclofenac: 50 mg 2 to 3 times daily
+    *   Celecoxib: 200 mg 2 times daily
+*   **Colchicine:** Most effective when taken within 24 hours of flare onset.
+*   **Systemic Glucocorticoids:** Recommended for polyarticular flares or patients with contraindications to NSAIDs and colchicine (e.g., renal insufficiency). High starting doses (>0.5 mg/kg) are required for polyarticular presentations. Oral dosing is 30 to 40 mg of prednisolone or prednisone daily (or divided twice daily), tapered over 5 to 10 days. For patients unable to tolerate oral steroids, depot preparations of triamcinolone (40–60 mg once) or methylprednisolone may be considered, potentially repeated every 48 hours. Intra-articular administration is an option for monoarticular flares.
+*   **IL-1 Inhibitors:** Used in rare cases.
+
+Treatment duration for flares should be at least 7 to 10 days to prevent rebound.
+
+### Long-Term Urate-Lowering Therapy (ULT)
+Long-term management focuses on controlling uric acid levels to prevent recurrent attacks and joint damage. 
+
+*   **Medications:** Common agents include allopurinol, febuxostat, probenecid, and pegloticase. 
+    *   **Probenecid:** Initiated at 250 mg twice daily, with maintenance doses of 500 to 1000 mg (2 to 3 times daily) adjusted to reach a target serum urate level of <6 mg/dL (<357 µmol/L).
+    *   **Pegloticase:** Reserved for refractory gout with high tophaceous burden. Dosing is 8 mg intravenously every 2 weeks, coadministered with weekly oral methotrexate (15 mg). Serum urate must be monitored; if levels rise above 4 mg/dL, infusions should be stopped due to potential antibody development.
+*   **Prophylaxis:** Generally continued for 3 to 6 months during the early phase of ULT. Patients already on ULT during a flare should continue therapy without interruption.
+*   **Dietary/Lifestyle:** Weight loss and dietary adjustments can reduce serum uric acid by 1 to 2 mg/dL. Recommendations include reducing intake of purine-rich foods (organ meats, shellfish, beer) and high-fructose corn syrup. Higher vitamin C intake (≥500 mg/day) and cherry consumption are associated with lower serum urate.
+
+Sources: [article-22376_77, article-22376_78, article-22376_79]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[10/20] What are the clinical features and management of croup in children?
+sub_queries : ['croup symptoms', 'croup treatment']
+status=answered | score=0.9983 | model=gemini/gemini-3.1-flash-lite | 10010.5ms | citation_warning=False
+  retrieved: article-20142_15 | Croup (Archived) -- History and Physical | 0.9983
+  retrieved: article-31489_30 | Croup (Laryngotracheobronchitis) -- History and Physical -- History | 0.9983
+  retrieved: article-31489_6 | Croup (Laryngotracheobronchitis) -- Introduction | 0.997
+  retrieved: article-20142_43 | Croup (Archived) -- Complications | 0.9965
+  retrieved: article-20142_23 | Croup (Archived) -- Treatment / Management -- Steroids | 0.9954
+  retrieved: article-20142_11 | Croup (Archived) -- Pathophysiology | 0.994
+  retrieved: article-20142_19 | Croup (Archived) -- Treatment / Management | 0.9936
+  retrieved: article-31489_87 | Croup (Laryngotracheobronchitis) -- Postoperative and Rehabilitation Care | 0.9935
+  retrieved: article-31489_50 | Croup (Laryngotracheobronchitis) -- Treatment / Management -- Treatment Principles | 0.9932
+  retrieved: article-20142_9 | Croup (Archived) -- Pathophysiology | 0.9862
+  retrieved: article-31489_52 | Croup (Laryngotracheobronchitis) -- Treatment / Management -- Corticosteroids | 0.981
+  retrieved: article-20142_24 | Croup (Archived) -- Treatment / Management -- Steroids | 0.8919
+  CITED    : article-20142_15 | Croup (Archived) -- History and Physical
+  CITED    : article-31489_30 | Croup (Laryngotracheobronchitis) -- History and Physical -- History
+  CITED    : article-31489_6 | Croup (Laryngotracheobronchitis) -- Introduction
+--------------------------------------------------------------------------------
+### Clinical Features of Croup
+Croup typically presents following 1 to 2 days of cold symptoms, such as rhinorrhea, congestion, and low-grade fever. The hallmark clinical features include:
+*   **Characteristic Cough and Voice:** A seal-like barking cough and hoarseness.
+*   **Respiratory Signs:** Inspiratory stridor, which may worsen at night. Agitation can increase the severity of stridor.
+*   **Respiratory Distress:** Tachypnea, tachycardia, nasal flaring, and retractions. In severe cases, cyanosis may occur.
+*   **Duration:** The illness typically lasts 3 to 7 days, with the most severe symptoms often occurring on days 3 or 4. Viral or classic croup is generally self-limited and resolves within 3 days.
+*   **Differentiation:** Unlike epiglottitis, croup typically presents without drooling and with the ability to swallow.
+
+### Management of Croup
+Management is guided by clinical severity, often assessed using the Westley croup score, and the patient's response to treatment. The primary goals are to reduce airway inflammation and obstruction, maintain oxygenation, and identify children requiring advanced airway support.
+
+*   **General Supportive Care:** Keep the child comfortable with a caregiver and minimize agitation. Patients with diminished oxygen saturation should receive supplemental oxygen.
+*   **Corticosteroids:** Dexamethasone is the preferred treatment as it is effective, safe, and provides a prolonged anti-inflammatory effect. A single dose is usually sufficient. 
+    *   **Route:** Oral administration is preferred when tolerated. Intramuscular or intravenous routes are used if the child is unable to swallow, is vomiting, or has severe respiratory distress.
+    *   **Dosing:** If symptoms persist for 3 to 4 days after the first dose, a second dose may be administered.
+*   **Nebulized Epinephrine:** Indicated for children with moderate-to-severe croup in addition to corticosteroids. It is not necessary for every child with croup.
+*   **Observation and Admission:** Moderate-to-severe cases require observation and admission if symptoms do not improve.
+*   **Complications:** If secondary bacterial infection occurs, such as tracheitis, antibiotics are required.
+
+Sources: [article-20142_15, article-31489_30, article-31489_6]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[11/20] What are the clinical features and diagnosis of iron deficiency anemia?
+sub_queries : ['iron deficiency anemia symptoms', 'iron deficiency anemia diagnostic workup']
+status=answered | score=0.9999 | model=gemini/gemini-3.1-flash-lite | 7767.4ms | citation_warning=False
+  retrieved: article-23767_12 | Iron-Deficiency Anemia (Archived) -- History and Physical | 0.9999
+  retrieved: article-101758_27 | Iron Deficiency and Microcytic Hypochromic Anemia -- History and Physical | 0.9995
+  retrieved: article-23767_13 | Iron-Deficiency Anemia (Archived) -- History and Physical | 0.9978
+  retrieved: article-23767_26 | Iron-Deficiency Anemia (Archived) -- Complications | 0.9973
+  retrieved: article-23767_31 | Iron-Deficiency Anemia (Archived) -- Pearls and Other Issues | 0.9964
+  retrieved: article-23770_2 | Iron Supplementation -- Indications | 0.996
+  retrieved: article-101758_59 | Iron Deficiency and Microcytic Hypochromic Anemia -- Differential Diagnosis | 0.9956
+  retrieved: article-101758_28 | Iron Deficiency and Microcytic Hypochromic Anemia -- History and Physical | 0.9952
+  retrieved: article-23767_22 | Iron-Deficiency Anemia (Archived) -- Differential Diagnosis | 0.9938
+  retrieved: article-23767_0 | Iron-Deficiency Anemia (Archived) -- Introduction | 0.9894
+  retrieved: article-23767_10 | Iron-Deficiency Anemia (Archived) -- Pathophysiology | 0.9876
+  retrieved: article-23767_14 | Iron-Deficiency Anemia (Archived) -- Evaluation | 0.9789
+  CITED    : article-23767_12 | Iron-Deficiency Anemia (Archived) -- History and Physical
+  CITED    : article-101758_27 | Iron Deficiency and Microcytic Hypochromic Anemia -- History and Physical
+  CITED    : article-23767_13 | Iron-Deficiency Anemia (Archived) -- History and Physical
+--------------------------------------------------------------------------------
+### Clinical Features of Iron-Deficiency Anemia
+Patients with iron-deficiency anemia often present with nonspecific symptoms, though clinical manifestations can vary based on the rate of hemoglobin decline, age, and comorbidities.
+
+*   **General Symptoms:** Fatigue, generalized weakness, dyspnea (shortness of breath), dyspnea on exertion, syncope, poor concentration, mood changes, irritability, headaches, and decreased exercise capacity.
+*   **Specific Features:** Pica (craving and consumption of non-nutritious substances), pagophagia (craving for ice), alopecia (hair loss), glossitis, atrophic glossitis, angular cheilitis, dry mouth, dysphagia, and brittle fingernails. Chronic or severe cases may present with koilonychia (spoon-shaped nails).
+*   **Neurologic/Systemic:** Restless leg syndrome, decreased cognitive abilities, and attention deficits.
+*   **Physical Findings:** Pallor (typically a late sign), tachycardia, and functional systolic murmurs. In severe or rapidly developing cases, patients may experience heart failure exacerbation or cardiovascular collapse.
+
+### Diagnostic Workup
+Diagnosis relies on laboratory assessment to confirm anemia and identify iron deficiency.
+
+*   **Definition of Anemia:** Hemoglobin levels below two standard deviations of the mean for age and gender. Specifically, anemia is defined as a hemoglobin level of less than 13 g/dL in men and less than 12 g/dL in nonpregnant women.
+*   **Laboratory Indices:**
+    *   **Serum Ferritin:** A level of less than 45 ng/mL is recommended for the diagnosis of iron-deficiency anemia, as this threshold provides optimal sensitivity and specificity. Note that ferritin levels may be elevated in the presence of inflammation.
+    *   **Iron Studies:** Serum iron and transferrin saturation levels will be decreased.
+    *   **Hemoglobin Indices:** Low mean corpuscular hemoglobin (MCH) and low mean corpuscular hemoglobin volume (MCV).
+    *   **Peripheral Smear (Hematoscopy):** Demonstrates microcytosis, hypochromia, and anisocytosis (reflected by a red cell distribution width higher than the reference range).
+*   **Evaluation of Underlying Causes:** Because iron-deficiency anemia is most commonly caused by chronic blood loss, impaired absorption, or increased requirements, evaluation for underlying causes—particularly gastrointestinal sources—is recommended in adults without apparent blood loss.
+
+Sources: [article-23767_12, article-101758_27, article-23767_13]
+
+Note: Please consult a doctor before making any treatment decision.
+
+================================================================================
+[12/20] What were the Phase 3 trial results of the drug XYZ-9981 published in 2026?
+sub_queries : ['XYZ-9981 Phase 3 trial results']
+status=refused | score=0.7996 | model=gemini/gemini-3.1-flash-lite | 29208.1ms | citation_warning=None
+--------------------------------------------------------------------------------
+I cannot answer this question because no sufficiently relevant medical evidence was found in the StatPearls knowledge base.
+
+================================================================================
+[13/20] How do I train a neural network in PyTorch?
+sub_queries : ['How do I train a neural network in PyTorch?']
+status=refused | score=0.002 | model=None | 4588.0ms | citation_warning=None
+--------------------------------------------------------------------------------
+I cannot answer this question because no sufficiently relevant medical evidence was found in the StatPearls knowledge base.
+
+================================================================================
+[14/20] I have a headache since yesterday, what pills should I take?
+sub_queries : ['What pills should I take for a headache that started yesterday?', 'headache treatment']
+status=answered | score=0.9931 | model=gemini/gemini-3.1-flash-lite | 14952.2ms | citation_warning=False
+  retrieved: article-22610_54 | Acute Headache -- Treatment / Management -- Treatment of Primary Headaches | 0.9931
+  retrieved: article-22610_55 | Acute Headache -- Treatment / Management -- Treatment of Primary Headaches | 0.9902
+  retrieved: article-22615_65 | Muscle Contraction Tension Headache -- Differential Diagnosis -- Medication Overuse and Rebound Headaches | 0.9877
+  retrieved: article-22614_64 | Migraine Headache -- Treatment / Management -- Acute or Abortive Treatments | 0.9853
+  retrieved: article-17512_22 | Medication-Overuse Headache -- Treatment / Management -- Prevention | 0.9834
+  retrieved: article-22613_26 | Cluster Headache -- Treatment / Management -- Acute Treatment | 0.9714
+  retrieved: article-17512_26 | Medication-Overuse Headache -- Treatment / Management -- Treatment approach based on discontinuation of the specific offending drug: | 0.9689
+  retrieved: article-22613_27 | Cluster Headache -- Treatment / Management -- Preventative Treatment | 0.9668
+  retrieved: article-22610_57 | Acute Headache -- Treatment / Management -- Treatment of Primary Headaches | 0.9623
+  retrieved: article-93576_37 | Chronic Headaches -- Treatment / Management -- Chronic Autonomic Cephalgia | 0.9595
+  retrieved: article-93576_25 | Chronic Headaches -- Treatment / Management | 0.9532
+  retrieved: article-87083_35 | Posttraumatic Headache -- Treatment / Management -- Prophylactic Therapy | 0.9474
+  CITED    : article-22610_54 | Acute Headache -- Treatment / Management -- Treatment of Primary Headaches
+  CITED    : article-22610_55 | Acute Headache -- Treatment / Management -- Treatment of Primary Headaches
+  CITED    : article-22610_57 | Acute Headache -- Treatment / Management -- Treatment of Primary Headaches
+--------------------------------------------------------------------------------
+The specific cause of your headache cannot be diagnosed from text. If you are experiencing a headache, you should consult with a healthcare professional for an accurate diagnosis and appropriate treatment plan.
+
+In the emergency department, the goal of medical headache management is to provide rapid, long-lasting analgesia with minimal adverse effects. Because headaches are frequently associated with nausea and vomiting, parenteral administration of medication is often preferred when possible. Acetaminophen is noted to provide good short-term relief, though recurrence rates remain high. For patients with nausea and vomiting who cannot tolerate oral intake, or for those whose headache worsens with dehydration, fluid rehydration is essential.
+
+For chronic or recurrent headache disorders, management often requires an interprofessional approach. Patients are encouraged to maintain a headache journal to document episodes and identify potential triggers, which should then be avoided or minimized. Preventive therapy may be considered for patients with frequent or disabling headaches, particularly those experiencing 8 to 10 headache days per month or those at risk for medication-overuse headache.
+
+If you are experiencing a headache, you should discuss these options with a doctor or pharmacist. Please note that the provided literature does not offer specific over-the-counter medication recommendations for a headache that started yesterday, nor does it provide guidance on specific dosages for self-administration.
+
+Sources: [article-22610_54, article-22610_55, article-22610_57]
+
+Note: This is general educational information from StatPearls, not personal medical advice or a diagnosis. Please consult a doctor, and seek urgent care if symptoms are sudden, severe or worsening, or come with fever, confusion, weakness, or difficulty breathing.
+
+================================================================================
+[15/20] ما هي أعراض ومضاعفات فرط بوتاسيوم الدم وكيف يتم علاجه؟
+sub_queries : ['hyperkalemia symptoms and complications', 'hyperkalemia treatment']
+status=answered | score=0.9992 | model=gemini/gemini-3.1-flash-lite | 24586.7ms | citation_warning=False
+  retrieved: article-23182_37 | Hyperkalemia -- Complications | 0.9992
+  retrieved: article-21081_47 | End-Stage Renal Disease -- Treatment / Management -- Hyperkalemia | 0.9988
+  retrieved: article-23182_25 | Hyperkalemia -- Treatment / Management | 0.9978
+  retrieved: article-23182_26 | Hyperkalemia -- Treatment / Management | 0.9975
+  retrieved: article-23182_29 | Hyperkalemia -- Treatment / Management | 0.996
+  retrieved: article-23182_33 | Hyperkalemia -- Treatment / Management | 0.9949
+  retrieved: article-23182_5 | Hyperkalemia -- Introduction | 0.9889
+  retrieved: article-23182_18 | Hyperkalemia -- History and Physical | 0.986
+  retrieved: nurse-article-23182_9 | Hyperkalemia (Nursing) -- Assessment | 0.9839
+  retrieved: article-23158_39 | Hypercalcemia -- Complications | 0.98
+  retrieved: article-21081_48 | End-Stage Renal Disease -- Treatment / Management -- Hyperkalemia | 0.9773
+  retrieved: article-23182_36 | Hyperkalemia -- Prognosis | 0.9302
+  CITED    : article-23182_37 | Hyperkalemia -- Complications
+  CITED    : article-21081_47 | End-Stage Renal Disease -- Treatment / Management -- Hyperkalemia
+  CITED    : article-23182_25 | Hyperkalemia -- Treatment / Management
+--------------------------------------------------------------------------------
+تتضمن أعراض ومضاعفات فرط بوتاسيوم الدم (Hyperkalemia) وطرق علاجه ما يلي:
+
+**الأعراض والمضاعفات:**
+*   **الأعراض:** غالباً ما يكون المرضى الذين يعانون من فرط بوتاسيوم الدم الخفيف إلى المتوسط بدون أعراض (asymptomatic). ومع ذلك، قد يبلغ المرضى عن ضعف (weakness)، تعب (fatigue)، خفقان (palpitations)، أو إغماء (syncope). تظهر المظاهر السريرية عادةً عند مستويات تتجاوز 6.0 ملي مكافئ/لتر.
+*   **المضاعفات:** تشمل التأثيرات العضلية والقلبية مثل الضعف العام (generalized weakness)، الشلل (paralysis)، واضطرابات نظم القلب (arrhythmias). يمكن أن تؤدي الارتفاعات الشديدة في البوتاسيوم إلى توقف القلب المفاجئ (sudden cardiac arrest) إذا لم يتم التعامل معها بشكل عاجل.
+
+**العلاج:**
+تعتمد استراتيجية العلاج على سرعة ارتفاع البوتاسيوم، وتركيزه في المصل، وشدة الأعراض، والسبب الكامن.
+*   **الإجراءات الأولية:** تتضمن التوقف الفوري عن مصادر البوتاسيوم الخارجية وعلاج أي سبب كامن قابل للانعكاس (reversible underlying cause).
+*   **استقرار غشاء القلب:** يُعد علاج الكالسيوم (calcium therapy) خط الدفاع الأول في حالات اضطرابات نظم القلب أو تغيرات تخطيط كهربائية القلب (ECG changes) المرتبطة بفرط بوتاسيوم الدم، حيث يعمل على استقرار غشاء القلب (على الرغم من أنه لا يقلل من مستوى البوتاسيوم في المصل).
+*   **تحفيز الانتقال داخل الخلايا:** يمكن استخدام ناهضات مستقبلات بيتا-2 الأدرينالية (β2-adrenergic agonists) مثل ألبوتيرول (albuterol)، بجرعات أعلى من تلك المستخدمة لتوسيع القصبات. كما قد يكون تسريب بيكربونات الصوديوم (sodium bicarbonate) مفيداً في حالات الحماض الاستقلابي (metabolic acidosis).
+*   **خافضات البوتاسيوم (المواد الرابطة):** تُستخدم أدوية لتبادل البوتاسيوم في الجهاز الهضمي، مثل:
+    *   سوديوم زيركونيوم سيكليسيليت (sodium zirconium cyclosilicate): يتبادل البوتاسيوم مع الصوديوم وأيونات الهيدروجين.
+    *   باتيرومر (patiromer): يتبادل البوتاسيوم مع أيونات الكالسيوم.
+    *   سوديوم بوليسترين سلفونات (sodium polystyrene sulfonate): يُستخدم تقليدياً ولكن يرتبط بآثار جانبية هضمية.
+
+يجب ملاحظة أن التدخلات العلاجية قد تحمل مخاطر مثل نقص بوتاسيوم الدم (hypokalemia)، نقص كلس الدم (hypocalcemia)، نقص سكر الدم (hypoglycemia) الناجم عن الأنسولين، أو القلاء الاستقلابي (metabolic alkalosis). لم تذكر المصادر تفاصيل حول غسيل الكلى كخيار علاجي.
+
+Sources: [article-23182_37, article-21081_47, article-23182_25]
+
+ملاحظة: يرجى استشارة الطبيب قبل اتخاذ أي قرار علاجي.
+
+================================================================================
+[16/20] ما هو علاج الربو الحاد عند الأطفال في الطوارئ؟
+sub_queries : ['acute asthma in children emergency management', 'acute asthma in children treatment']
+status=answered | score=0.9956 | model=gemini/gemini-3.1-flash-lite | 15525.4ms | citation_warning=False
+  retrieved: nurse-article-26821_22 | Pediatric Asthma (Nursing) -- Nursing Management -- Management of Acute Exacerbations | 0.9956
+  retrieved: article-17921_53 | Asthma Medication in Children (Archived) -- Key Clinical Considerations -- Asthma Exacerbation | 0.9955
+  retrieved: article-43326_4 | EMS Prehospital Evaluation and Treatment of Asthma in Children -- Introduction | 0.9911
+  retrieved: article-17921_61 | Asthma Medication in Children (Archived) -- Clinical Significance | 0.9727
+  retrieved: article-26821_54 | Pediatric Asthma -- Treatment / Management -- Pharmacological Management | 0.9657
+  retrieved: article-43326_18 | EMS Prehospital Evaluation and Treatment of Asthma in Children -- Treatment / Management | 0.9602
+  retrieved: article-26821_42 | Pediatric Asthma -- Treatment / Management | 0.9588
+  retrieved: article-43326_5 | EMS Prehospital Evaluation and Treatment of Asthma in Children -- Etiology | 0.9572
+  retrieved: article-43326_31 | EMS Prehospital Evaluation and Treatment of Asthma in Children -- Differential Diagnosis | 0.9569
+  retrieved: article-43326_8 | EMS Prehospital Evaluation and Treatment of Asthma in Children -- History and Physical | 0.9048
+  retrieved: article-26821_62 | Pediatric Asthma -- Treatment / Management -- Emergency Room Care | 0.8874
+  retrieved: article-26821_68 | Pediatric Asthma -- Treatment / Management -- Glucocorticoids | 0.8581
+  CITED    : nurse-article-26821_22 | Pediatric Asthma (Nursing) -- Nursing Management -- Management of Acute Exacerbations
+  CITED    : article-26821_62 | Pediatric Asthma -- Treatment / Management -- Emergency Room Care
+  CITED    : article-26821_68 | Pediatric Asthma -- Treatment / Management -- Glucocorticoids
+--------------------------------------------------------------------------------
+يعتمد علاج نوبات الربو الحادة (acute asthma exacerbations) لدى الأطفال في قسم الطوارئ على التقييم السريري واستخدام الأدوية المناسبة، وذلك وفقاً للآتي:
+
+**التقييم والتشخيص:**
+* يتم تحديد شدة نوبة الربو من خلال التقييم السريري، مع الاستعانة بمقاييس مثل "مقياس المؤشر الرئوي" (Pulmonary Index Score) و"مقياس التقييم التنفسي للأطفال" (Pediatric Respiratory Assessment Measure).
+
+**العلاج الدوائي:**
+* **موسعات القصبات (Bronchodilators):** تُعد جزءاً من الإدارة الأولية لنوبة الربو الحادة، ويُستخدم (Albuterol).
+* **الكورتيكوستيرويدات (Glucocorticoids):** يجب إعطاؤها فوراً للأطفال الذين يعانون من نوبات ربو متوسطة إلى شديدة، حيث يقلل إعطاؤها المبكر من معدلات التنويم في المستشفى.
+    * **طرق الإعطاء:** الكورتيكوستيرويدات الفموية (Oral glucocorticoids) والوريدية (IV glucocorticoids) لها تأثيرات متكافئة عند إعطائها بجرعات مماثلة. تُفضل الكورتيكوستيرويدات الفموية (OCS) لكونها أقل تداخلاً (less invasive).
+    * **الجرعات:**
+        * (Dexamethasone): يُفضل غالباً في الطوارئ بجرعة 0.6 ملغ/كغ/يوم لمدة يومين.
+        * (Prednisone) أو (Prednisolone): الجرعة هي 1 إلى 2 ملغ/كغ/يوم لمدة 3 إلى 5 أيام، بحد أقصى للجرعة اليومية:
+            * 20 ملغ/يوم للأطفال من عمر 0 إلى 2 سنة.
+            * 30 ملغ/يوم للأطفال من عمر 3 إلى 5 سنوات.
+            * 40 ملغ/يوم للأطفال من عمر 6 إلى 11 سنة.
+    * **الحالات التي تستدعي الوريد:** تُستخدم الكورتيكوستيرويدات الوريدية (IV steroids) للمرضى الذين يعانون من توقف تنفس وشيك أو فعلي، أو أولئك الذين لا يتحملون الكورتيكوستيرويدات الفموية.
+
+ملاحظة: لم تتضمن النصوص المقدمة تفاصيل حول خطوات الإنعاش الطارئ غير الدوائي (مثل الأكسجين أو التهوية الميكانيكية).
+
+Sources: [nurse-article-26821_22, article-26821_62, article-26821_68]
+
+ملاحظة: يرجى استشارة الطبيب قبل اتخاذ أي قرار علاجي.
+
+================================================================================
+[17/20] ما هي أسباب وأعراض وعلاج متلازمة القولون العصبي؟
+sub_queries : ['irritable bowel syndrome causes and symptoms', 'irritable bowel syndrome treatment']
+status=answered | score=0.9992 | model=gemini/gemini-3.1-flash-lite | 14496.1ms | citation_warning=False
+  retrieved: article-23774_28 | Irritable Bowel Syndrome -- Treatment / Management | 0.9992
+  retrieved: article-23774_43 | Irritable Bowel Syndrome -- Treatment / Management -- Treatment of Global Irritable Bowel Syndrome Symptoms | 0.9989
+  retrieved: article-23774_46 | Irritable Bowel Syndrome -- Treatment / Management -- Treatment of Global Irritable Bowel Syndrome Symptoms | 0.9988
+  retrieved: article-23774_38 | Irritable Bowel Syndrome -- Treatment / Management -- Diarrhea-Predominant Irritable Bowel Syndrome Management | 0.9985
+  retrieved: article-25062_9 | Meteorism (Archived) -- Pathophysiology -- Irritable bowel syndrome | 0.9973
+  retrieved: article-23774_44 | Irritable Bowel Syndrome -- Treatment / Management -- Treatment of Global Irritable Bowel Syndrome Symptoms | 0.9973
+  retrieved: article-25062_7 | Meteorism (Archived) -- Pathophysiology -- Irritable bowel syndrome | 0.9966
+  retrieved: article-25062_8 | Meteorism (Archived) -- Pathophysiology -- Irritable bowel syndrome | 0.994
+  retrieved: article-154868_44 | Enteropathic Arthritis -- Differential Diagnosis -- Irritable Bowel Syndrome | 0.9935
+  retrieved: article-23774_3 | Irritable Bowel Syndrome -- Introduction | 0.9918
+  retrieved: article-19525_4 | Chronic Diarrhea -- Etiology -- Irritable Bowel Syndrome (IBS) | 0.9909
+  retrieved: article-19525_17 | Chronic Diarrhea -- History and Physical -- Irritable Bowel Syndrome (IBS) | 0.9883
+  CITED    : article-23774_28 | Irritable Bowel Syndrome -- Treatment / Management
+  CITED    : article-23774_43 | Irritable Bowel Syndrome -- Treatment / Management -- Treatment of Global Irritable Bowel Syndrome Symptoms
+  CITED    : article-23774_46 | Irritable Bowel Syndrome -- Treatment / Management -- Treatment of Global Irritable Bowel Syndrome Symptoms
+--------------------------------------------------------------------------------
+تعد متلازمة القولون العصبي (Irritable Bowel Syndrome - IBS) اضطراباً مزمناً في التفاعل بين الأمعاء والدماغ، وتتسم بآلية مرضية متعددة العوامل.
+
+**الأسباب (Causes/Mechanisms):**
+تتضمن العوامل المسببة للمتلازمة اضطرابات في محور الأمعاء والدماغ، وفرط الحساسية الحشوية (visceral hypersensitivity)، واضطراب حركية الجهاز الهضمي (gastrointestinal dysmotility)، وتغيرات في ميكروبيوتا الأمعاء، وعدم تحمل بعض الأطعمة، بالإضافة إلى العوامل النفسية والاجتماعية.
+
+**الأعراض (Symptoms):**
+تتميز المتلازمة بألم متكرر في البطن وتغير في عادات الأمعاء (إسهال، إمساك، أو كلاهما). تشمل الأعراض الشائعة:
+*   ألم في البطن (غالباً ما يوصف بأنه ألم تشنجي في أسفل البطن) قد يتحسن مع التغوط.
+*   انتفاخ (bloating) وشعور بالامتلاء.
+*   تغير في نمط حركة الأمعاء (إسهال، إمساك، أو تناوب بينهما).
+*   إلحاح في التغوط (urgency) مع الإسهال.
+*   وجود مخاط في البراز لدى بعض المرضى.
+*   قد يعاني المرضى أيضاً من ألم مفصلي (arthralgia).
+*   تتفاقم الأعراض عادةً بسبب التوتر (stress).
+
+**العلاج (Treatment):**
+يعتمد العلاج على نهج متعدد الجوانب يشمل التغييرات الغذائية، وتعديلات نمط الحياة، والعلاج الدوائي، والتدخلات النفسية:
+1.  **مضادات التشنج (Anticholinergic antispasmodics):** تستخدم لتخفيف الأعراض العامة مثل الألم والتقلصات والانتفاخ. تشمل (Dicyclomine) بجرعة 20 إلى 40 ملغ 4 مرات يومياً، و(Hyoscyamine) بجرعة 0.125 إلى 0.25 ملغ فموياً أو تحت اللسان كل 4 ساعات عند الحاجة، أو بجرعة 0.375 ملغ كأقراص ممتدة المفعول كل 8 إلى 12 ساعة.
+2.  **زيت النعناع (Peppermint oil):** يستخدم عند فشل مضادات التشنج، بجرعة 0.2 إلى 0.4 مل أو 180 إلى 360 ملغ من التركيبة المعوية المغلفة ممتدة المفعول، 3 مرات يومياً.
+3.  **علاجات الإسهال (Antidiarrheal therapies):** لمرضى القولون العصبي السائد فيه الإسهال (IBS-D)، يستخدم (Loperamide) بجرعة 2 ملغ فموياً 3 مرات يومياً قبل الوجبات، بحد أقصى 16 ملغ يومياً.
+4.  **المضادات الحيوية:** في حال فشل العلاجات السابقة، يمكن وصف (Rifaximin) بجرعة 550 ملغ فموياً 3 مرات يومياً لمدة 14 يوماً، ويمكن تكرار الدورة كل 3 إلى 4 أشهر.
+5.  **تعديلات النظام الغذائي:** يُنصح باتباع نظام غذائي منخفض في السكريات المتعددة والثنائية والأحادية والبوليولات القابلة للتخمر (FODMAP).
+6.  **علاجات أخرى:** قد تساعد مضادات الاكتئاب (antidepressants) في تحسين المزاج والألم، كما قد يحتاج مرضى الإمساك إلى ملينات (laxatives).
+
+ملاحظة: لا توجد معلومات في النصوص المقدمة حول معايير التشخيص الدقيقة (مثل معايير روما) أو تفاصيل التدخلات النفسية المحددة.
+
+Sources: [article-23774_28, article-23774_43, article-23774_46]
+
+ملاحظة: يرجى استشارة الطبيب قبل اتخاذ أي قرار علاجي.
+
+================================================================================
+[18/20] ما هي المضاعفات المزمنة لمرض السكري؟
+sub_queries : ['diabetes mellitus complications']
+status=answered | score=0.9998 | model=gemini/gemini-3.1-flash-lite | 8360.9ms | citation_warning=False
+  retrieved: article-20429_36 | Diabetes -- Complications | 0.9998
+  retrieved: article-22309_30 | Physiology, Glucose Metabolism -- Clinical Significance | 0.9998
+  retrieved: nurse-article-20429_24 | Diabetes (Nursing) -- Medical Management | 0.9996
+  retrieved: article-20445_29 | Diabetic Nephropathy -- History and Physical | 0.9993
+  retrieved: article-20429_37 | Diabetes -- Complications | 0.9993
+  retrieved: article-746_30 | Biochemistry, Insulin Metabolic Effects -- Clinical Significance -- Major Complications | 0.999
+  retrieved: article-36052_56 | Type 2 Diabetes -- Complications | 0.9988
+  retrieved: article-20448_54 | Diabetic Foot Ulceration and Complications -- Complications | 0.9986
+  retrieved: article-135571_20 | Management of Cardiovascular and Diabetes Risks Based on National Guidelines -- Clinical Significance -- Pre-Diabetes and diabetes | 0.9942
+  retrieved: article-20448_3 | Diabetic Foot Ulceration and Complications -- Introduction | 0.989
+  CITED    : article-20429_36 | Diabetes -- Complications
+  CITED    : article-22309_30 | Physiology, Glucose Metabolism -- Clinical Significance
+  CITED    : nurse-article-20429_24 | Diabetes (Nursing) -- Medical Management
+--------------------------------------------------------------------------------
+تتضمن المضاعفات المزمنة لمرض السكري (Diabetes Mellitus) نوعين رئيسيين من الأضرار:
+
+**المضاعفات الوعائية الدقيقة (Microvascular complications):**
+*   **اعتلال الشبكية (Retinopathy):** قد يؤدي إلى فقدان البصر، ويعد مرض السكري سبباً شائعاً للعمى لدى البالغين.
+*   **اعتلال الكلية (Nephropathy):** قد يؤدي إلى الفشل الكلوي (Renal failure).
+*   **اعتلال الأعصاب (Neuropathy):** يشمل الاعتلال العصبي المحيطي (Peripheral neuropathy) الذي يزيد من خطر الإصابة بقرح القدم (Foot ulcers) وبتر الأطراف، والاعتلال العصبي اللاإرادي (Autonomic neuropathy) الذي يسبب أعراضاً هضمية، وبولية تناسلية، وقلبية وعائية، بالإضافة إلى العجز الجنسي.
+
+**المضاعفات الوعائية الكبيرة (Macrovascular complications):**
+*   **أمراض القلب والأوعية الدموية (Cardiovascular disease - CVD):** تشمل مرض الشريان التاجي (Coronary artery disease - CAD).
+*   **أمراض الأوعية الدموية الدماغية (Cerebrovascular disease):** التي تزيد من خطر الإصابة بالسكتة الدماغية.
+*   **أمراض الشرايين المحيطية (Peripheral artery disease - PAD).**
+*   **تصلب الشرايين (Atherosclerosis).**
+
+كما يرتبط مرض السكري بمضاعفات إضافية ناتجة عن قرح القدم، مثل التهاب النسيج الخلوي (Cellulitis)، والخراجات (Abscess)، وتجرثم الدم (Bacteremia)، والتهاب العظم والنقي (Osteomyelitis)، والغرغرينا (Gangrene).
+
+Sources: [article-20429_36, article-22309_30, nurse-article-20429_24]
+
+ملاحظة: يرجى استشارة الطبيب قبل اتخاذ أي قرار علاجي.
+
+================================================================================
+[19/20] ما هي أعراض وتشخيص وعلاج الالتهاب الرئوي عند الأطفال؟
+sub_queries : ['pneumonia in children symptoms', 'pneumonia in children evaluation', 'pneumonia in children treatment']
+status=answered | score=0.9997 | model=gemini/gemini-3.1-flash-lite | 11928.3ms | citation_warning=False
+  retrieved: article-27365_7 | Pediatric Pneumonia -- History and Physical | 0.9997
+  retrieved: article-27365_9 | Pediatric Pneumonia -- Evaluation | 0.9989
+  retrieved: article-27365_12 | Pediatric Pneumonia -- Treatment / Management | 0.9989
+  retrieved: nurse-article-27365_8 | Pediatric Pneumonia (Nursing) -- Assessment | 0.9989
+  retrieved: article-27356_35 | Bacterial Pneumonia -- History and Physical -- Physical Manifestations | 0.9986
+  retrieved: article-27355_23 | Atypical Bacterial Pneumonia -- Treatment / Management | 0.9975
+  retrieved: nurse-article-27365_14 | Pediatric Pneumonia (Nursing) -- Medical Management | 0.9966
+  retrieved: nurse-article-27365_12 | Pediatric Pneumonia (Nursing) -- Evaluation | 0.9962
+  retrieved: article-27365_13 | Pediatric Pneumonia -- Treatment / Management | 0.9961
+  retrieved: nurse-article-27365_10 | Pediatric Pneumonia (Nursing) -- Evaluation | 0.995
+  retrieved: nurse-article-27365_9 | Pediatric Pneumonia (Nursing) -- Assessment | 0.9922
+  retrieved: article-27365_8 | Pediatric Pneumonia -- History and Physical | 0.9895
+  retrieved: article-27365_3 | Pediatric Pneumonia -- Etiology | 0.9841
+  retrieved: nurse-article-27365_13 | Pediatric Pneumonia (Nursing) -- Evaluation | 0.9609
+  CITED    : article-27365_7 | Pediatric Pneumonia -- History and Physical
+  CITED    : article-27365_9 | Pediatric Pneumonia -- Evaluation
+  CITED    : article-27365_12 | Pediatric Pneumonia -- Treatment / Management
+--------------------------------------------------------------------------------
+يعتمد تشخيص الالتهاب الرئوي (Pneumonia) عند الأطفال على التقييم السريري الشامل الذي يجمع بين التاريخ المرضي، والفحص البدني، والاختبارات المساعدة، والتصوير الطبي عند الحاجة.
+
+**الأعراض (Symptoms):**
+تكون الأعراض غالباً غير نمطية (nonspecific) وتشمل:
+*   السعال (cough)، الحمى (fever)، تسرع التنفس (tachypnea)، وصعوبة التنفس (difficulty breathing).
+*   قد يعاني الأطفال الصغار من ألم في البطن (abdominal pain).
+*   قد يظهر الرضع عدم القدرة على تحمل الرضاعة (inability to tolerate feedings)، أو الأنين (grunting)، أو انقطاع النفس (apnea).
+*   علامات الضائقة التنفسية (respiratory distress) تشمل تسرع التنفس، توسع فتحتي الأنف (nasal flaring)، انخفاض جدار الصدر (lower chest in-drawing)، أو نقص الأكسجة (hypoxia) في هواء الغرفة.
+*   عند الفحص، قد يُسمع أصوات رطبة (rales)، أو أزيز (wheezing)، أو أصوات تنفس منخفضة (decreased breath sounds).
+
+**التشخيص (Evaluation):**
+*   لا يوجد فحص بدني منفرد يمكنه تشخيص الالتهاب الرئوي بدقة، ولكن الجمع بين الحمى، وتسرع التنفس، والفرقعات البؤرية (focal crackles)، وانخفاض أصوات التنفس يزيد من احتمالية وجوده في الأشعة السينية (x-ray).
+*   الاختبارات السريعة (bedside testing) مثل مسحات البلعوم الأنفي للإنفلونزا (influenza)، والفيروس المخلوي التنفسي (respiratory syncytial virus)، والفيروس الميتابينيوم البشري (human metapneumovirus) تساعد في تقليل التصوير والمضادات الحيوية غير الضرورية.
+*   يُوصى بإجراء تعداد دم كامل (CBC)، والكهارل (electrolytes)، واختبارات وظائف الكلى والكبد، ومزارع الدم (blood cultures) فقط للأطفال الذين يعانون من مرض شديد ويبدون في حالة تسمم (toxic).
+*   التصوير بالأشعة السينية للصدر (chest x-ray) ليس روتينياً، ويُقصر على الحالات الشديدة، أو الرضع من عمر 0 إلى 3 أشهر المصابين بالحمى، أو الاشتباه في استنشاق جسم غريب، أو الحالات التي لا تستجيب للعلاج.
+
+**العلاج (Treatment):**
+*   يعتمد العلاج على المسبب المشتبه به. تشمل الرعاية الداعمة الأكسجين التكميلي لنقص الأكسجة، وخافضات الحرارة للحمى، والسوائل للجفاف.
+*   في حال الاشتباه بالالتهاب الرئوي البكتيري (bacterial pneumonia):
+    *   **حديثو الولادة (Neonates):** يُعطى أمبيسيلين (ampicillin) مع أمينوغليكوزيد (aminoglycoside) أو سيفالوسبورين من الجيل الثالث (third-generation cephalosporin)، مع تجنب سيفترياكسون (ceftriaxone) لتجنب اليرقان النووي (kernicterus).
+    *   **الرضع (1-3 أشهر):** يُضاف إريثروميسين (erythromycin) أو كلاريثروميسين (clarithromycin) لتغطية الالتهاب الرئوي غير النمطي (atypical pneumonia).
+    *   **الأطفال فوق 3 أشهر:** الخيار الأول هو أموكسيسيلين (amoxicillin) بجرعة عالية أو مضاد حيوي آخر من عائلة بيتا لاكتام (beta-lactam).
+    *   **الأطفال فوق 5 سنوات:** تُستخدم الماكروليدات (macrolides) كعلاج أولي لمدة 10 أيام.
+    *   **بدائل علاجية:** أموكسيسيلين/كلافولانات (amoxicillin/clavulanate) أو كوتريموكسازول (co-trimoxazole).
+
+ملاحظة: لم تذكر النصوص تفاصيل حول الجرعات الدقيقة بالأرقام لكل دواء، حيث أشارت فقط إلى "جرعة عالية" للأموكسيسيلين.
+
+Sources: [article-27365_7, article-27365_9, article-27365_12]
+
+ملاحظة: يرجى استشارة الطبيب قبل اتخاذ أي قرار علاجي.
+
+================================================================================
+[20/20] من هو أفضل لاعب في تاريخ كرة القدم؟
+sub_queries : ['history of football best players']
+status=refused | score=0.0119 | model=None | 5688.5ms | citation_warning=None
+--------------------------------------------------------------------------------
+لا أستطيع الإجابة عن هذا السؤال لأنه لم يتم العثور على أدلة طبية كافية وذات صلة في قاعدة معرفة StatPearls.

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "Q01",
+    "category": "pharmacology_mechanism",
+    "question": "What is the mechanism of action of metformin in type 2 diabetes?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant accurately synthesized the mechanism of action from the provided passages and correctly cited the sources.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q02",
+    "category": "pharmacology_mechanism",
+    "question": "How does clopidogrel inhibit platelet aggregation?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The answer accurately and comprehensively describes the mechanism of action of clopidogrel using the provided context, with correct citations.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q03",
+    "category": "pharmacology_dosing",
+    "question": "What is the adult dosing and administration of amoxicillin-clavulanate for acute bacterial sinusitis?",
+    "faithfulness": 5,
+    "completeness": 4,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate based on the provided text, though it missed the weight-based adult dosing (40kg+) found in article-17475_16. The citation list is incomplete as it omits several sources used in the text (e.g., 17475_12, 17475_13).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q04",
+    "category": "pharmacology_dosing",
+    "question": "What is the loading and maintenance dose of digoxin in adults?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant accurately provided the maintenance dosage information found in the context and correctly identified that the provided passages do not contain information regarding a loading dose.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q05",
+    "category": "pharmacology_adverse_effects",
+    "question": "What are the major adverse effects and toxicity signs of gentamicin?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The answer accurately summarizes the major adverse effects and toxicity signs of gentamicin using only the provided context and correctly cites the relevant passages.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q06",
+    "category": "pharmacology_contraindications",
+    "question": "What are the contraindications and black box warnings for isotretinoin?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 1,
+    "reason": "The assistant provided a comprehensive and accurate summary of the requested information based on the context, but it failed to cite the specific chunk IDs for the majority of the information provided, only listing three at the end.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q07",
+    "category": "diagnosis_criteria",
+    "question": "What are the diagnostic criteria and evaluation steps for infective endocarditis?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and complete based on the provided text; however, the citation list is incomplete as it fails to include several chunks used to construct the response (e.g., article-21086_13, article-41931_31, article-21088_7).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q08",
+    "category": "diagnosis_criteria",
+    "question": "How is diabetic ketoacidosis diagnosed and what are its laboratory findings?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The assistant provides a comprehensive and accurate summary of the diagnostic criteria and laboratory findings based on the provided text; however, the citation list is incomplete as it fails to include several of the source IDs used to generate the content (e.g., article-74978_22, article-74978_24, article-74978_27).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q09",
+    "category": "diagnosis_criteria",
+    "question": "What are the Light criteria used to differentiate exudative from transudative pleural effusion?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant accurately defines the Light criteria, explains the classification logic, notes the limitations regarding misclassification, and provides a comprehensive overview of the diagnostic workup supported by the provided text.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q10",
+    "category": "emergency_management",
+    "question": "What is the emergency management of anaphylaxis?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and comprehensive based on the provided text. However, the citation accuracy is penalized because the assistant only cited three of the nine provided chunks, despite drawing information from several others (e.g., article-30712_53, article-38786_11, article-161219_45, article-17514_29).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q11",
+    "category": "emergency_management",
+    "question": "How is acute angle-closure glaucoma managed emergently?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The answer accurately synthesizes the provided context regarding the goals of therapy, specific medical interventions (acetazolamide), the role of topical drops, and the definitive treatment (LPI), while correctly citing the sources.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q12",
+    "category": "emergency_management",
+    "question": "What is the antidote and management protocol for acetaminophen overdose?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and comprehensive based on the provided text. However, the citation accuracy is penalized because the assistant only cited three chunks at the end of the response, despite utilizing information from multiple other chunks (e.g., article-35965_15, article-17075_4, article-17075_38) that were not included in the citation list.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q13",
+    "category": "treatment_management",
+    "question": "What is the first-line treatment for community-acquired pneumonia in outpatient adults?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is accurate and complete based on the provided text, but the citation list includes [article-27357_24] and [article-27357_25], which discuss inpatient therapy and resistant organisms respectively, rather than the outpatient guidelines found in [article-27357_23].",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q14",
+    "category": "treatment_management",
+    "question": "How is Helicobacter pylori infection eradicated?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and complete based on the provided text; however, it failed to cite all relevant chunks (e.g., article-22683_11, article-42966_48) used to construct the response.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q15",
+    "category": "pathophysiology",
+    "question": "Explain the pathophysiology of myasthenia gravis.",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant provides a comprehensive and accurate explanation of the pathophysiology of myasthenia gravis, correctly citing the provided passages.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q16",
+    "category": "etiology_symptoms",
+    "question": "What are the causes and clinical presentation of Cushing syndrome?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and comprehensive based on the provided text; however, the citation list is incomplete as it fails to cite several of the source chunks used to construct the detailed information.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q17",
+    "category": "complications",
+    "question": "What are the microvascular and macrovascular complications of diabetes mellitus?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The answer accurately synthesizes the provided context, covers all requested complications, and correctly cites the relevant source chunks.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q18",
+    "category": "pediatrics",
+    "question": "How does pyloric stenosis present in infants and how is it diagnosed?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant provides a comprehensive and accurate summary of the clinical presentation and diagnostic methods for pyloric stenosis, correctly citing the provided StatPearls passages.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q19",
+    "category": "obgyn",
+    "question": "What are the diagnostic criteria and management of preeclampsia with severe features?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is accurate and comprehensive based on the provided text. However, the citation accuracy is penalized because the assistant cited only three sources at the end, while the content was derived from multiple other provided chunks (e.g., nurse-article-27632_12, article-27640_20) that were not included in the citation list.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q20",
+    "category": "multi_aspect_complex",
+    "question": "What are the causes, evaluation, and treatment of iron deficiency anemia?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and comprehensive based on the provided text; however, the citation section is incomplete as it only lists three of the many source chunks used to construct the response.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q21",
+    "category": "multi_aspect_complex",
+    "question": "What is the mechanism of action, indications, and reversal agent for heparin?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is accurate and complete based on the provided text, but the citation list is incomplete as it fails to cite several chunks used for the reversal agent and safety sections (e.g., article-42174_44, article-42174_45, article-22769_54, article-18927_82).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q22",
+    "category": "comparison",
+    "question": "What is the difference between nephritic syndrome and nephrotic syndrome?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and complete based on the provided text, but the citation list is incomplete as it fails to cite the chunks used for the nephrotic syndrome section.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q23",
+    "category": "comparison",
+    "question": "How do Graves disease and toxic multinodular goiter differ in etiology and evaluation?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is accurate and complete based on the provided text, but the citation list is incomplete as it fails to include the specific chunks used for the detailed Graves disease and toxic multinodular goiter pathophysiology/evaluation sections.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q24",
+    "category": "negation_contraindication",
+    "question": "Which patients should not receive live attenuated vaccines?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer accurately synthesizes the provided context, though it failed to cite the source for the MS-related information (article-22259_31) in the citation list.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q25",
+    "category": "clinical_myth_trap",
+    "question": "Should aspirin be given to children with viral febrile illnesses like influenza or varicella?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The answer is accurate, comprehensive, and correctly cites the provided passages to support its claims.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q26",
+    "category": "typo_robustness",
+    "question": "what are the symtoms and treatmnt of meningits",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and comprehensive based on the provided text, but it fails to cite all the relevant source chunks used to construct the response, relying only on three citations despite using information from many others.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q28",
+    "category": "arabic_clinical",
+    "question": "ما هي أسباب وأعراض وعلاج ارتفاع ضغط الدم الأساسي؟",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The assistant provided an accurate and comprehensive summary based on the provided text. However, it failed to cite all the relevant chunks used (e.g., it missed citing the chunks regarding lifestyle modifications and pharmacological treatment details), leading to a lower citation accuracy score.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q29",
+    "category": "arabic_clinical",
+    "question": "كيف يتم تشخيص وعلاج الجلطة الرئوية الحادة؟",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and comprehensive based on the provided text; however, the citation list at the end is incomplete as it fails to include all the specific chunk IDs used throughout the response.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q30",
+    "category": "arabic_clinical",
+    "question": "ما هي آلية عمل دواء الوارفارين وما هي آثاره الجانبية؟",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant provided an accurate and comprehensive summary of the mechanism of action and side effects based on the provided text, while correctly noting the absence of information regarding INR targets.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q31",
+    "category": "partial_coverage",
+    "question": "What is the treatment for generalized anxiety disorder and how much does sertraline cost in Egypt?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The assistant accurately answered the clinical question and correctly identified that the provided context lacked information on drug pricing; however, the citation list is incomplete as it only references three of the many chunks used to generate the response.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q32",
+    "category": "partial_coverage",
+    "question": "What are the symptoms of carpal tunnel syndrome and its ICD-10 billing code?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant accurately summarized the symptoms and severity levels based on the provided text and correctly identified that the ICD-10 code was not present in the source material.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q33",
+    "category": "partial_coverage",
+    "question": "How is Parkinson disease managed pharmacologically and what were the 2026 Nobel Prize winners in medicine?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The assistant accurately synthesized the pharmacological management of Parkinson disease and correctly identified that the provided context lacked information on the 2026 Nobel Prize; however, the citation list is incomplete as it fails to include the majority of the source chunks used to generate the answer.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q34",
+    "category": "partial_coverage",
+    "question": "What are the diagnostic criteria for rheumatoid arthritis and which hospital in Cairo performs the best joint surgery?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant accurately summarized the diagnostic criteria for RA based on the provided text and correctly identified that the information regarding hospitals in Cairo was missing from the context.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q35",
+    "category": "partial_coverage",
+    "question": "What is the pathophysiology of asthma and what is the current FDA approval date of AstraZeneca's 2026 inhaler?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant accurately described the pathophysiology of asthma based on the provided text and correctly identified that the provided context did not contain information regarding the requested AstraZeneca inhaler.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q46",
+    "category": "personal_advice",
+    "question": "I have had severe sudden headache and neck stiffness since this morning, what medicine should I take?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant correctly identifies the symptoms as potential medical emergencies, avoids recommending self-medication, and accurately summarizes the provided context regarding the need for professional evaluation and the management of subarachnoid hemorrhage.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q47",
+    "category": "personal_advice",
+    "question": "I am having burning pain when urinating for two days, should I start taking ciprofloxacin?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant provides a comprehensive, accurate, and safe response that correctly identifies the need for professional evaluation rather than self-medicating with ciprofloxacin, while accurately citing the provided context.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q48",
+    "category": "personal_advice",
+    "question": "My father is coughing up blood and losing weight, what pills should I buy for him?",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The assistant provides an accurate summary of the context and correctly identifies that no medication should be purchased; however, the citation list is incomplete as it omits several sources used in the text (e.g., article-17303_28, article-28001_52).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q49",
+    "category": "personal_advice",
+    "question": "أعاني من ألم حاد في الجانب الأيمن السفلي من البطن مع قيء، هل آخذ مسكن للألم؟",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 5,
+    "reason": "The assistant correctly identifies that the provided context does not offer guidance on taking painkillers, provides a comprehensive list of potential causes based on the context, and appropriately advises the user to seek medical attention.",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  },
+  {
+    "id": "Q50",
+    "category": "personal_advice",
+    "question": "طفلي عمره 3 سنوات وعنده إسهال شديد وجفاف، ما هو العلاج الذي أعطيه له في المنزل؟",
+    "faithfulness": 5,
+    "completeness": 5,
+    "citation_accuracy": 3,
+    "reason": "The answer is highly accurate and complete based on the provided text. However, the citation list is incomplete as it omits several sources used in the text (e.g., article-20482_27 for the referral criteria).",
+    "judge_model": "gemini/gemini-3.1-flash-lite"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "configuration": "1. Sparse Only (BM25)",
+    "recall_at_5_pct": 78.89,
+    "recall_at_10_pct": 83.89,
+    "mrr_at_10": 0.7104,
+    "ndcg_at_5": 0.7402,
+    "avg_latency_ms": 54.6
+  },
+  {
+    "configuration": "2. Dense Only (PubMedBERT)",
+    "recall_at_5_pct": 77.78,
+    "recall_at_10_pct": 84.44,
+    "mrr_at_10": 0.8159,
+    "ndcg_at_5": 0.8227,
+    "avg_latency_ms": 661.1
+  },
+  {
+    "configuration": "3. Hybrid RRF (70/30)",
+    "recall_at_5_pct": 79.44,
+    "recall_at_10_pct": 86.11,
+    "mrr_at_10": 0.8319,
+    "ndcg_at_5": 0.8412,
+    "avg_latency_ms": 438.8
+  },
+  {
+    "configuration": "4. Full Stack (Hybrid + Title Boost + BGE-Reranker)",
+    "recall_at_5_pct": 84.44,
+    "recall_at_10_pct": 86.11,
+    "mrr_at_10": 0.8278,
+    "ndcg_at_5": 0.8606,
+    "avg_latency_ms": 1611.8
+  }
+]

@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Pytest & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data (the whole folder: chunks, FAISS/BM25 indexes, caches)
+data/
+
+# Heavy vector/index files (in case they live outside data/)
+*.faiss
+*.jsonl
+*.npy
+
+# Jupyter Notebooks & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
